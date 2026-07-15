@@ -1,0 +1,1457 @@
+[
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "csv",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "csv",
+        "description": "csv",
+        "detail": "csv",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "numpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "numpy",
+        "description": "numpy",
+        "detail": "numpy",
+        "documentation": {}
+    },
+    {
+        "label": "read_images_binary",
+        "importPath": "colmap_read",
+        "description": "colmap_read",
+        "isExtraImport": true,
+        "detail": "colmap_read",
+        "documentation": {}
+    },
+    {
+        "label": "read_points3D_binary",
+        "importPath": "colmap_read",
+        "description": "colmap_read",
+        "isExtraImport": true,
+        "detail": "colmap_read",
+        "documentation": {}
+    },
+    {
+        "label": "qvec2rotmat",
+        "importPath": "colmap_read",
+        "description": "colmap_read",
+        "isExtraImport": true,
+        "detail": "colmap_read",
+        "documentation": {}
+    },
+    {
+        "label": "read_cameras_binary",
+        "importPath": "colmap_read",
+        "description": "colmap_read",
+        "isExtraImport": true,
+        "detail": "colmap_read",
+        "documentation": {}
+    },
+    {
+        "label": "read_images_binary",
+        "importPath": "colmap_read",
+        "description": "colmap_read",
+        "isExtraImport": true,
+        "detail": "colmap_read",
+        "documentation": {}
+    },
+    {
+        "label": "read_points3D_binary",
+        "importPath": "colmap_read",
+        "description": "colmap_read",
+        "isExtraImport": true,
+        "detail": "colmap_read",
+        "documentation": {}
+    },
+    {
+        "label": "qvec2rotmat",
+        "importPath": "colmap_read",
+        "description": "colmap_read",
+        "isExtraImport": true,
+        "detail": "colmap_read",
+        "documentation": {}
+    },
+    {
+        "label": "read_cameras_binary",
+        "importPath": "colmap_read",
+        "description": "colmap_read",
+        "isExtraImport": true,
+        "detail": "colmap_read",
+        "documentation": {}
+    },
+    {
+        "label": "read_images_binary",
+        "importPath": "colmap_read",
+        "description": "colmap_read",
+        "isExtraImport": true,
+        "detail": "colmap_read",
+        "documentation": {}
+    },
+    {
+        "label": "qvec2rotmat",
+        "importPath": "colmap_read",
+        "description": "colmap_read",
+        "isExtraImport": true,
+        "detail": "colmap_read",
+        "documentation": {}
+    },
+    {
+        "label": "read_points3D_binary",
+        "importPath": "colmap_read",
+        "description": "colmap_read",
+        "isExtraImport": true,
+        "detail": "colmap_read",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "argparse",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "argparse",
+        "description": "argparse",
+        "detail": "argparse",
+        "documentation": {}
+    },
+    {
+        "label": "re",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "re",
+        "description": "re",
+        "detail": "re",
+        "documentation": {}
+    },
+    {
+        "label": "struct",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "struct",
+        "description": "struct",
+        "detail": "struct",
+        "documentation": {}
+    },
+    {
+        "label": "collections",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "collections",
+        "description": "collections",
+        "detail": "collections",
+        "documentation": {}
+    },
+    {
+        "label": "Counter",
+        "importPath": "collections",
+        "description": "collections",
+        "isExtraImport": true,
+        "detail": "collections",
+        "documentation": {}
+    },
+    {
+        "label": "matplotlib",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "matplotlib",
+        "description": "matplotlib",
+        "detail": "matplotlib",
+        "documentation": {}
+    },
+    {
+        "label": "matplotlib.pyplot",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "matplotlib.pyplot",
+        "description": "matplotlib.pyplot",
+        "detail": "matplotlib.pyplot",
+        "documentation": {}
+    },
+    {
+        "label": "Image",
+        "importPath": "PIL",
+        "description": "PIL",
+        "isExtraImport": true,
+        "detail": "PIL",
+        "documentation": {}
+    },
+    {
+        "label": "Image",
+        "importPath": "PIL",
+        "description": "PIL",
+        "isExtraImport": true,
+        "detail": "PIL",
+        "documentation": {}
+    },
+    {
+        "label": "Image",
+        "importPath": "PIL",
+        "description": "PIL",
+        "isExtraImport": true,
+        "detail": "PIL",
+        "documentation": {}
+    },
+    {
+        "label": "median",
+        "importPath": "statistics",
+        "description": "statistics",
+        "isExtraImport": true,
+        "detail": "statistics",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "NamedTuple",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Iterable",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "NamedTuple",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Sequence",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Tuple",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "NamedTuple",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "camera_intrinsics",
+        "importPath": "public_test_pipeline",
+        "description": "public_test_pipeline",
+        "isExtraImport": true,
+        "detail": "public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "discover_scenes",
+        "importPath": "public_test_pipeline",
+        "description": "public_test_pipeline",
+        "isExtraImport": true,
+        "detail": "public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "read_cameras_binary",
+        "importPath": "public_test_pipeline",
+        "description": "public_test_pipeline",
+        "isExtraImport": true,
+        "detail": "public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "read_images_binary",
+        "importPath": "public_test_pipeline",
+        "description": "public_test_pipeline",
+        "isExtraImport": true,
+        "detail": "public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "read_points3D_binary",
+        "importPath": "public_test_pipeline",
+        "description": "public_test_pipeline",
+        "isExtraImport": true,
+        "detail": "public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "resolve_dataset_root",
+        "importPath": "public_test_pipeline",
+        "description": "public_test_pipeline",
+        "isExtraImport": true,
+        "detail": "public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "math",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "math",
+        "description": "math",
+        "detail": "math",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "shutil",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "shutil",
+        "description": "shutil",
+        "detail": "shutil",
+        "documentation": {}
+    },
+    {
+        "label": "subprocess",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "subprocess",
+        "description": "subprocess",
+        "detail": "subprocess",
+        "documentation": {}
+    },
+    {
+        "label": "time",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "time",
+        "description": "time",
+        "detail": "time",
+        "documentation": {}
+    },
+    {
+        "label": "zipfile",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "zipfile",
+        "description": "zipfile",
+        "detail": "zipfile",
+        "documentation": {}
+    },
+    {
+        "label": "asdict",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "cv2",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "cv2",
+        "description": "cv2",
+        "detail": "cv2",
+        "documentation": {}
+    },
+    {
+        "label": "load_train_poses",
+        "importPath": "pose_loader",
+        "description": "pose_loader",
+        "isExtraImport": true,
+        "detail": "pose_loader",
+        "documentation": {}
+    },
+    {
+        "label": "optical_axis_world",
+        "kind": 2,
+        "importPath": "scripts.analysis.view_direction_ood",
+        "description": "scripts.analysis.view_direction_ood",
+        "peekOfCode": "def optical_axis_world(qvec: np.ndarray) -> np.ndarray:\n    \"\"\"World-space optical axis (+Z of camera) for a COLMAP world-to-camera rotation.\"\"\"\n    R = qvec2rotmat(qvec)\n    return R[2, :]  # R^T @ [0,0,1]\ndef up_world(qvec: np.ndarray) -> np.ndarray:\n    \"\"\"World-space camera up (-Y of camera, since image y points down).\"\"\"\n    R = qvec2rotmat(qvec)\n    return -R[1, :]  # R^T @ [0,-1,0]\ndef camera_center_world(qvec: np.ndarray, tvec: np.ndarray) -> np.ndarray:\n    R = qvec2rotmat(qvec)",
+        "detail": "scripts.analysis.view_direction_ood",
+        "documentation": {}
+    },
+    {
+        "label": "up_world",
+        "kind": 2,
+        "importPath": "scripts.analysis.view_direction_ood",
+        "description": "scripts.analysis.view_direction_ood",
+        "peekOfCode": "def up_world(qvec: np.ndarray) -> np.ndarray:\n    \"\"\"World-space camera up (-Y of camera, since image y points down).\"\"\"\n    R = qvec2rotmat(qvec)\n    return -R[1, :]  # R^T @ [0,-1,0]\ndef camera_center_world(qvec: np.ndarray, tvec: np.ndarray) -> np.ndarray:\n    R = qvec2rotmat(qvec)\n    return -R.T @ tvec\ndef unit(v: np.ndarray) -> np.ndarray:\n    n = np.linalg.norm(v, axis=-1, keepdims=True)\n    return v / np.clip(n, 1e-12, None)",
+        "detail": "scripts.analysis.view_direction_ood",
+        "documentation": {}
+    },
+    {
+        "label": "camera_center_world",
+        "kind": 2,
+        "importPath": "scripts.analysis.view_direction_ood",
+        "description": "scripts.analysis.view_direction_ood",
+        "peekOfCode": "def camera_center_world(qvec: np.ndarray, tvec: np.ndarray) -> np.ndarray:\n    R = qvec2rotmat(qvec)\n    return -R.T @ tvec\ndef unit(v: np.ndarray) -> np.ndarray:\n    n = np.linalg.norm(v, axis=-1, keepdims=True)\n    return v / np.clip(n, 1e-12, None)\ndef angles_deg_between(a: np.ndarray, b: np.ndarray) -> np.ndarray:\n    \"\"\"Pairwise angle (deg) matrix between rows of a (M,3) and rows of b (N,3), all unit.\"\"\"\n    dots = np.clip(a @ b.T, -1.0, 1.0)\n    return np.degrees(np.arccos(dots))",
+        "detail": "scripts.analysis.view_direction_ood",
+        "documentation": {}
+    },
+    {
+        "label": "unit",
+        "kind": 2,
+        "importPath": "scripts.analysis.view_direction_ood",
+        "description": "scripts.analysis.view_direction_ood",
+        "peekOfCode": "def unit(v: np.ndarray) -> np.ndarray:\n    n = np.linalg.norm(v, axis=-1, keepdims=True)\n    return v / np.clip(n, 1e-12, None)\ndef angles_deg_between(a: np.ndarray, b: np.ndarray) -> np.ndarray:\n    \"\"\"Pairwise angle (deg) matrix between rows of a (M,3) and rows of b (N,3), all unit.\"\"\"\n    dots = np.clip(a @ b.T, -1.0, 1.0)\n    return np.degrees(np.arccos(dots))\ndef load_test_poses(csv_path: Path):\n    qs, cs = [], []\n    with open(csv_path, newline=\"\") as f:",
+        "detail": "scripts.analysis.view_direction_ood",
+        "documentation": {}
+    },
+    {
+        "label": "angles_deg_between",
+        "kind": 2,
+        "importPath": "scripts.analysis.view_direction_ood",
+        "description": "scripts.analysis.view_direction_ood",
+        "peekOfCode": "def angles_deg_between(a: np.ndarray, b: np.ndarray) -> np.ndarray:\n    \"\"\"Pairwise angle (deg) matrix between rows of a (M,3) and rows of b (N,3), all unit.\"\"\"\n    dots = np.clip(a @ b.T, -1.0, 1.0)\n    return np.degrees(np.arccos(dots))\ndef load_test_poses(csv_path: Path):\n    qs, cs = [], []\n    with open(csv_path, newline=\"\") as f:\n        for r in csv.DictReader(f):\n            q = np.array([float(r[\"qw\"]), float(r[\"qx\"]), float(r[\"qy\"]), float(r[\"qz\"])])\n            t = np.array([float(r[\"tx\"]), float(r[\"ty\"]), float(r[\"tz\"])])",
+        "detail": "scripts.analysis.view_direction_ood",
+        "documentation": {}
+    },
+    {
+        "label": "load_test_poses",
+        "kind": 2,
+        "importPath": "scripts.analysis.view_direction_ood",
+        "description": "scripts.analysis.view_direction_ood",
+        "peekOfCode": "def load_test_poses(csv_path: Path):\n    qs, cs = [], []\n    with open(csv_path, newline=\"\") as f:\n        for r in csv.DictReader(f):\n            q = np.array([float(r[\"qw\"]), float(r[\"qx\"]), float(r[\"qy\"]), float(r[\"qz\"])])\n            t = np.array([float(r[\"tx\"]), float(r[\"ty\"]), float(r[\"tz\"])])\n            qs.append(q)\n            cs.append(t)\n    return qs, cs\ndef sanity_check_optical_axis(images, points3D) -> float:",
+        "detail": "scripts.analysis.view_direction_ood",
+        "documentation": {}
+    },
+    {
+        "label": "sanity_check_optical_axis",
+        "kind": 2,
+        "importPath": "scripts.analysis.view_direction_ood",
+        "description": "scripts.analysis.view_direction_ood",
+        "peekOfCode": "def sanity_check_optical_axis(images, points3D) -> float:\n    \"\"\"Optical axis should point from the camera toward the 3D points it observes.\n    Returns median cos(angle) between optical axis and (mean observed point - center).\n    Should be strongly positive (~1) if the formula/convention is right.\"\"\"\n    cosines = []\n    for im in images.values():\n        pids = [p for p in im.point3D_ids if p != -1 and p in points3D]\n        if len(pids) < 5:\n            continue\n        pts = np.array([points3D[p].xyz for p in pids])",
+        "detail": "scripts.analysis.view_direction_ood",
+        "documentation": {}
+    },
+    {
+        "label": "analyze_scene",
+        "kind": 2,
+        "importPath": "scripts.analysis.view_direction_ood",
+        "description": "scripts.analysis.view_direction_ood",
+        "peekOfCode": "def analyze_scene(set_name: str, scene_dir: Path) -> dict:\n    scene = scene_dir.name\n    sparse = scene_dir / \"train\" / \"sparse\" / \"0\"\n    images = read_images_binary(sparse / \"images.bin\")\n    points3D = read_points3D_binary(sparse / \"points3D.bin\")\n    # ---- train images.bin includes test-image entries (EDA_FINDINGS §3).\n    # Restrict \"train\" optical axes to actual train image files so the comparison is\n    # train-set vs test-set, not (train+test) vs test.\n    train_files = {p.name for p in (scene_dir / \"train\" / \"images\").glob(\"*\") if p.is_file()}\n    train_ims = [im for im in images.values() if im.name in train_files]",
+        "detail": "scripts.analysis.view_direction_ood",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "scripts.analysis.view_direction_ood",
+        "description": "scripts.analysis.view_direction_ood",
+        "peekOfCode": "def main():\n    results = []\n    for set_name, set_dir in SETS.items():\n        for scene_dir in sorted(set_dir.iterdir()):\n            if not (scene_dir / \"train\" / \"sparse\" / \"0\" / \"images.bin\").exists():\n                continue\n            print(f\"Processing {set_name}/{scene_dir.name} ...\")\n            results.append(analyze_scene(set_name, scene_dir))\n    with open(OUT / \"view_direction_ood.json\", \"w\") as f:\n        json.dump(results, f, indent=2)",
+        "detail": "scripts.analysis.view_direction_ood",
+        "documentation": {}
+    },
+    {
+        "label": "ROOT",
+        "kind": 5,
+        "importPath": "scripts.analysis.view_direction_ood",
+        "description": "scripts.analysis.view_direction_ood",
+        "peekOfCode": "ROOT = Path(r\"I:\\VAR 2026 Digital Twin\\data\\phase1\")\nOUT = Path(r\"I:\\VAR 2026 Digital Twin\\eda_output\")\nOUT.mkdir(exist_ok=True)\nSETS = {\n    \"public_set\": ROOT / \"public_set\",\n    \"private_set1\": ROOT / \"private_set1\",\n}\ndef optical_axis_world(qvec: np.ndarray) -> np.ndarray:\n    \"\"\"World-space optical axis (+Z of camera) for a COLMAP world-to-camera rotation.\"\"\"\n    R = qvec2rotmat(qvec)",
+        "detail": "scripts.analysis.view_direction_ood",
+        "documentation": {}
+    },
+    {
+        "label": "OUT",
+        "kind": 5,
+        "importPath": "scripts.analysis.view_direction_ood",
+        "description": "scripts.analysis.view_direction_ood",
+        "peekOfCode": "OUT = Path(r\"I:\\VAR 2026 Digital Twin\\eda_output\")\nOUT.mkdir(exist_ok=True)\nSETS = {\n    \"public_set\": ROOT / \"public_set\",\n    \"private_set1\": ROOT / \"private_set1\",\n}\ndef optical_axis_world(qvec: np.ndarray) -> np.ndarray:\n    \"\"\"World-space optical axis (+Z of camera) for a COLMAP world-to-camera rotation.\"\"\"\n    R = qvec2rotmat(qvec)\n    return R[2, :]  # R^T @ [0,0,1]",
+        "detail": "scripts.analysis.view_direction_ood",
+        "documentation": {}
+    },
+    {
+        "label": "SETS",
+        "kind": 5,
+        "importPath": "scripts.analysis.view_direction_ood",
+        "description": "scripts.analysis.view_direction_ood",
+        "peekOfCode": "SETS = {\n    \"public_set\": ROOT / \"public_set\",\n    \"private_set1\": ROOT / \"private_set1\",\n}\ndef optical_axis_world(qvec: np.ndarray) -> np.ndarray:\n    \"\"\"World-space optical axis (+Z of camera) for a COLMAP world-to-camera rotation.\"\"\"\n    R = qvec2rotmat(qvec)\n    return R[2, :]  # R^T @ [0,0,1]\ndef up_world(qvec: np.ndarray) -> np.ndarray:\n    \"\"\"World-space camera up (-Y of camera, since image y points down).\"\"\"",
+        "detail": "scripts.analysis.view_direction_ood",
+        "documentation": {}
+    },
+    {
+        "label": "replace_once",
+        "kind": 2,
+        "importPath": "scripts.apply_msa_patch",
+        "description": "scripts.apply_msa_patch",
+        "peekOfCode": "def replace_once(text: str, old: str, new: str, label: str) -> str:\n    if new in text:\n        print(f\"[skip] {label}: already patched\")\n        return text\n    if old not in text:\n        raise RuntimeError(f\"Cannot patch {label}: marker not found\")\n    return text.replace(old, new, 1)\ndef patch_arguments(repo: Path) -> None:\n    path = repo / \"arguments\" / \"__init__.py\"\n    src = path.read_text(encoding=\"utf-8\")",
+        "detail": "scripts.apply_msa_patch",
+        "documentation": {}
+    },
+    {
+        "label": "patch_arguments",
+        "kind": 2,
+        "importPath": "scripts.apply_msa_patch",
+        "description": "scripts.apply_msa_patch",
+        "peekOfCode": "def patch_arguments(repo: Path) -> None:\n    path = repo / \"arguments\" / \"__init__.py\"\n    src = path.read_text(encoding=\"utf-8\")\n    marker = \"        self.densify_grad_threshold = 0.0002\\n\"\n    block = marker + (\n        \"        # Msa-Splatting-style adaptive density control. Disabled by default.\\n\"\n        \"        self.msa_enabled = False\\n\"\n        \"        self.msa_max_fold = 5\\n\"\n        \"        self.msa_split_phi = 1.6\\n\"\n        \"        self.msa_clone_offset = 0.25\\n\"",
+        "detail": "scripts.apply_msa_patch",
+        "documentation": {}
+    },
+    {
+        "label": "patch_train",
+        "kind": 2,
+        "importPath": "scripts.apply_msa_patch",
+        "description": "scripts.apply_msa_patch",
+        "peekOfCode": "def patch_train(repo: Path) -> None:\n    path = repo / \"train.py\"\n    src = path.read_text(encoding=\"utf-8\")\n    # Current official repository call (Oct-2025 code line). Keep a fallback\n    # regular expression for minor whitespace changes.\n    old = (\n        \"gaussians.densify_and_prune(opt.densify_grad_threshold, 0.005, \"\n        \"scene.cameras_extent, size_threshold, radii)\"\n    )\n    new = (",
+        "detail": "scripts.apply_msa_patch",
+        "documentation": {}
+    },
+    {
+        "label": "patch_gaussian_model",
+        "kind": 2,
+        "importPath": "scripts.apply_msa_patch",
+        "description": "scripts.apply_msa_patch",
+        "peekOfCode": "def patch_gaussian_model(repo: Path) -> None:\n    path = repo / \"scene\" / \"gaussian_model.py\"\n    src = path.read_text(encoding=\"utf-8\")\n    if \"_msa_fold_count\" in src:\n        print(\"[skip] gaussian_model.py already patched\")\n        return\n    pattern = re.compile(\n        r\"    def densify_and_split\\(.*?\\n    def add_densification_stats\",\n        flags=re.DOTALL,\n    )",
+        "detail": "scripts.apply_msa_patch",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "scripts.apply_msa_patch",
+        "description": "scripts.apply_msa_patch",
+        "peekOfCode": "def main() -> None:\n    parser = argparse.ArgumentParser()\n    parser.add_argument(\"repo\", type=Path, help=\"Path to cloned graphdeco gaussian-splatting repo\")\n    args = parser.parse_args()\n    repo = args.repo.resolve()\n    for required in [repo / \"train.py\", repo / \"scene\" / \"gaussian_model.py\", repo / \"arguments\" / \"__init__.py\"]:\n        if not required.exists():\n            raise FileNotFoundError(required)\n    patch_arguments(repo)\n    patch_train(repo)",
+        "detail": "scripts.apply_msa_patch",
+        "documentation": {}
+    },
+    {
+        "label": "MSA_METHODS",
+        "kind": 5,
+        "importPath": "scripts.apply_msa_patch",
+        "description": "scripts.apply_msa_patch",
+        "peekOfCode": "MSA_METHODS = r'''    @staticmethod\n    def _msa_fold_count(grad_mag, grad_threshold, max_fold):\n        \"\"\"Map a gradient magnitude to 1..max_fold children.\n        Msa-Splatting describes dynamically adjusted thresholds tau_n.  The\n        implementation uses integer multiples of the base 3DGS densification\n        threshold, which is deterministic and exposes max_fold as a CLI option.\n        \"\"\"\n        ratio = grad_mag / max(float(grad_threshold), 1e-12)\n        return torch.clamp(torch.floor(ratio).long(), min=1, max=max(1, int(max_fold)))\n    @staticmethod",
+        "detail": "scripts.apply_msa_patch",
+        "documentation": {}
+    },
+    {
+        "label": "read_cameras_binary",
+        "kind": 2,
+        "importPath": "scripts.colmap_read",
+        "description": "scripts.colmap_read",
+        "peekOfCode": "def read_cameras_binary(path):\n    cameras = {}\n    with open(path, \"rb\") as fid:\n        num_cameras = _read_next_bytes(fid, 8, \"Q\")[0]\n        for _ in range(num_cameras):\n            props = _read_next_bytes(fid, 24, \"iiQQ\")\n            camera_id = props[0]\n            model_id = props[1]\n            width = props[2]\n            height = props[3]",
+        "detail": "scripts.colmap_read",
+        "documentation": {}
+    },
+    {
+        "label": "read_images_binary",
+        "kind": 2,
+        "importPath": "scripts.colmap_read",
+        "description": "scripts.colmap_read",
+        "peekOfCode": "def read_images_binary(path):\n    images = {}\n    with open(path, \"rb\") as fid:\n        num_reg_images = _read_next_bytes(fid, 8, \"Q\")[0]\n        for _ in range(num_reg_images):\n            binary_image_properties = _read_next_bytes(fid, 64, \"idddddddi\")\n            image_id = binary_image_properties[0]\n            qvec = np.array(binary_image_properties[1:5])\n            tvec = np.array(binary_image_properties[5:8])\n            camera_id = binary_image_properties[8]",
+        "detail": "scripts.colmap_read",
+        "documentation": {}
+    },
+    {
+        "label": "read_points3D_binary",
+        "kind": 2,
+        "importPath": "scripts.colmap_read",
+        "description": "scripts.colmap_read",
+        "peekOfCode": "def read_points3D_binary(path):\n    points3D = {}\n    with open(path, \"rb\") as fid:\n        num_points = _read_next_bytes(fid, 8, \"Q\")[0]\n        for _ in range(num_points):\n            binary_point_line_properties = _read_next_bytes(fid, 43, \"QdddBBBd\")\n            point3D_id = binary_point_line_properties[0]\n            xyz = np.array(binary_point_line_properties[1:4])\n            rgb = np.array(binary_point_line_properties[4:7])\n            error = binary_point_line_properties[7]",
+        "detail": "scripts.colmap_read",
+        "documentation": {}
+    },
+    {
+        "label": "qvec2rotmat",
+        "kind": 2,
+        "importPath": "scripts.colmap_read",
+        "description": "scripts.colmap_read",
+        "peekOfCode": "def qvec2rotmat(qvec):\n    w, x, y, z = qvec\n    return np.array([\n        [1 - 2 * y**2 - 2 * z**2, 2 * x * y - 2 * z * w, 2 * x * z + 2 * y * w],\n        [2 * x * y + 2 * z * w, 1 - 2 * x**2 - 2 * z**2, 2 * y * z - 2 * x * w],\n        [2 * x * z - 2 * y * w, 2 * y * z + 2 * x * w, 1 - 2 * x**2 - 2 * y**2],\n    ])\ndef camera_center_from_w2c(qvec, tvec):\n    \"\"\"COLMAP images.bin stores world-to-camera (qvec,tvec). Camera center in world = -R^T t.\"\"\"\n    R = qvec2rotmat(qvec)",
+        "detail": "scripts.colmap_read",
+        "documentation": {}
+    },
+    {
+        "label": "camera_center_from_w2c",
+        "kind": 2,
+        "importPath": "scripts.colmap_read",
+        "description": "scripts.colmap_read",
+        "peekOfCode": "def camera_center_from_w2c(qvec, tvec):\n    \"\"\"COLMAP images.bin stores world-to-camera (qvec,tvec). Camera center in world = -R^T t.\"\"\"\n    R = qvec2rotmat(qvec)\n    C = -R.T @ tvec\n    return C",
+        "detail": "scripts.colmap_read",
+        "documentation": {}
+    },
+    {
+        "label": "CameraModel",
+        "kind": 5,
+        "importPath": "scripts.colmap_read",
+        "description": "scripts.colmap_read",
+        "peekOfCode": "CameraModel = collections.namedtuple(\"CameraModel\", [\"model_id\", \"model_name\", \"num_params\"])\nCamera = collections.namedtuple(\"Camera\", [\"id\", \"model\", \"width\", \"height\", \"params\"])\nImage = collections.namedtuple(\"Image\", [\"id\", \"qvec\", \"tvec\", \"camera_id\", \"name\", \"xys\", \"point3D_ids\"])\nPoint3D = collections.namedtuple(\"Point3D\", [\"id\", \"xyz\", \"rgb\", \"error\", \"image_ids\", \"point2D_idxs\"])\nCAMERA_MODELS = {\n    0: CameraModel(0, \"SIMPLE_PINHOLE\", 3),\n    1: CameraModel(1, \"PINHOLE\", 4),\n    2: CameraModel(2, \"SIMPLE_RADIAL\", 4),\n    3: CameraModel(3, \"RADIAL\", 5),\n    4: CameraModel(4, \"OPENCV\", 8),",
+        "detail": "scripts.colmap_read",
+        "documentation": {}
+    },
+    {
+        "label": "Camera",
+        "kind": 5,
+        "importPath": "scripts.colmap_read",
+        "description": "scripts.colmap_read",
+        "peekOfCode": "Camera = collections.namedtuple(\"Camera\", [\"id\", \"model\", \"width\", \"height\", \"params\"])\nImage = collections.namedtuple(\"Image\", [\"id\", \"qvec\", \"tvec\", \"camera_id\", \"name\", \"xys\", \"point3D_ids\"])\nPoint3D = collections.namedtuple(\"Point3D\", [\"id\", \"xyz\", \"rgb\", \"error\", \"image_ids\", \"point2D_idxs\"])\nCAMERA_MODELS = {\n    0: CameraModel(0, \"SIMPLE_PINHOLE\", 3),\n    1: CameraModel(1, \"PINHOLE\", 4),\n    2: CameraModel(2, \"SIMPLE_RADIAL\", 4),\n    3: CameraModel(3, \"RADIAL\", 5),\n    4: CameraModel(4, \"OPENCV\", 8),\n    5: CameraModel(5, \"OPENCV_FISHEYE\", 8),",
+        "detail": "scripts.colmap_read",
+        "documentation": {}
+    },
+    {
+        "label": "Image",
+        "kind": 5,
+        "importPath": "scripts.colmap_read",
+        "description": "scripts.colmap_read",
+        "peekOfCode": "Image = collections.namedtuple(\"Image\", [\"id\", \"qvec\", \"tvec\", \"camera_id\", \"name\", \"xys\", \"point3D_ids\"])\nPoint3D = collections.namedtuple(\"Point3D\", [\"id\", \"xyz\", \"rgb\", \"error\", \"image_ids\", \"point2D_idxs\"])\nCAMERA_MODELS = {\n    0: CameraModel(0, \"SIMPLE_PINHOLE\", 3),\n    1: CameraModel(1, \"PINHOLE\", 4),\n    2: CameraModel(2, \"SIMPLE_RADIAL\", 4),\n    3: CameraModel(3, \"RADIAL\", 5),\n    4: CameraModel(4, \"OPENCV\", 8),\n    5: CameraModel(5, \"OPENCV_FISHEYE\", 8),\n    6: CameraModel(6, \"FULL_OPENCV\", 12),",
+        "detail": "scripts.colmap_read",
+        "documentation": {}
+    },
+    {
+        "label": "Point3D",
+        "kind": 5,
+        "importPath": "scripts.colmap_read",
+        "description": "scripts.colmap_read",
+        "peekOfCode": "Point3D = collections.namedtuple(\"Point3D\", [\"id\", \"xyz\", \"rgb\", \"error\", \"image_ids\", \"point2D_idxs\"])\nCAMERA_MODELS = {\n    0: CameraModel(0, \"SIMPLE_PINHOLE\", 3),\n    1: CameraModel(1, \"PINHOLE\", 4),\n    2: CameraModel(2, \"SIMPLE_RADIAL\", 4),\n    3: CameraModel(3, \"RADIAL\", 5),\n    4: CameraModel(4, \"OPENCV\", 8),\n    5: CameraModel(5, \"OPENCV_FISHEYE\", 8),\n    6: CameraModel(6, \"FULL_OPENCV\", 12),\n    7: CameraModel(7, \"FOV\", 5),",
+        "detail": "scripts.colmap_read",
+        "documentation": {}
+    },
+    {
+        "label": "CAMERA_MODELS",
+        "kind": 5,
+        "importPath": "scripts.colmap_read",
+        "description": "scripts.colmap_read",
+        "peekOfCode": "CAMERA_MODELS = {\n    0: CameraModel(0, \"SIMPLE_PINHOLE\", 3),\n    1: CameraModel(1, \"PINHOLE\", 4),\n    2: CameraModel(2, \"SIMPLE_RADIAL\", 4),\n    3: CameraModel(3, \"RADIAL\", 5),\n    4: CameraModel(4, \"OPENCV\", 8),\n    5: CameraModel(5, \"OPENCV_FISHEYE\", 8),\n    6: CameraModel(6, \"FULL_OPENCV\", 12),\n    7: CameraModel(7, \"FOV\", 5),\n    8: CameraModel(8, \"SIMPLE_RADIAL_FISHEYE\", 4),",
+        "detail": "scripts.colmap_read",
+        "documentation": {}
+    },
+    {
+        "label": "load",
+        "kind": 2,
+        "importPath": "scripts.compare_experiments",
+        "description": "scripts.compare_experiments",
+        "peekOfCode": "def load(path: Path):\n    return json.loads(path.read_text(encoding=\"utf-8\"))\ndef main():\n    p = argparse.ArgumentParser()\n    p.add_argument(\"baseline\", type=Path)\n    p.add_argument(\"candidate\", type=Path)\n    args = p.parse_args()\n    base = load(args.baseline)\n    cand = load(args.candidate)\n    b = {r[\"scene\"]: r for r in base.get(\"scenes\", [])}",
+        "detail": "scripts.compare_experiments",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "scripts.compare_experiments",
+        "description": "scripts.compare_experiments",
+        "peekOfCode": "def main():\n    p = argparse.ArgumentParser()\n    p.add_argument(\"baseline\", type=Path)\n    p.add_argument(\"candidate\", type=Path)\n    args = p.parse_args()\n    base = load(args.baseline)\n    cand = load(args.candidate)\n    b = {r[\"scene\"]: r for r in base.get(\"scenes\", [])}\n    c = {r[\"scene\"]: r for r in cand.get(\"scenes\", [])}\n    names = sorted(set(b) & set(c))",
+        "detail": "scripts.compare_experiments",
+        "documentation": {}
+    },
+    {
+        "label": "w2c_camera_center",
+        "kind": 2,
+        "importPath": "scripts.eda_scenes",
+        "description": "scripts.eda_scenes",
+        "peekOfCode": "def w2c_camera_center(qvec, tvec):\n    R = qvec2rotmat(qvec)\n    return -R.T @ np.array(tvec)\ndef load_test_poses(csv_path):\n    rows = []\n    with open(csv_path, newline=\"\") as f:\n        reader = csv.DictReader(f)\n        for r in reader:\n            rows.append(r)\n    return rows",
+        "detail": "scripts.eda_scenes",
+        "documentation": {}
+    },
+    {
+        "label": "load_test_poses",
+        "kind": 2,
+        "importPath": "scripts.eda_scenes",
+        "description": "scripts.eda_scenes",
+        "peekOfCode": "def load_test_poses(csv_path):\n    rows = []\n    with open(csv_path, newline=\"\") as f:\n        reader = csv.DictReader(f)\n        for r in reader:\n            rows.append(r)\n    return rows\ndef bbox_of(points):\n    points = np.array(points)\n    return points.min(axis=0), points.max(axis=0)",
+        "detail": "scripts.eda_scenes",
+        "documentation": {}
+    },
+    {
+        "label": "bbox_of",
+        "kind": 2,
+        "importPath": "scripts.eda_scenes",
+        "description": "scripts.eda_scenes",
+        "peekOfCode": "def bbox_of(points):\n    points = np.array(points)\n    return points.min(axis=0), points.max(axis=0)\ndef point_in_bbox(p, mn, mx, margin=0.0):\n    span = mx - mn\n    mn2 = mn - margin * span\n    mx2 = mx + margin * span\n    return np.all(p >= mn2) and np.all(p <= mx2)\ndef analyze_scene(set_name, scene_dir):\n    scene = scene_dir.name",
+        "detail": "scripts.eda_scenes",
+        "documentation": {}
+    },
+    {
+        "label": "point_in_bbox",
+        "kind": 2,
+        "importPath": "scripts.eda_scenes",
+        "description": "scripts.eda_scenes",
+        "peekOfCode": "def point_in_bbox(p, mn, mx, margin=0.0):\n    span = mx - mn\n    mn2 = mn - margin * span\n    mx2 = mx + margin * span\n    return np.all(p >= mn2) and np.all(p <= mx2)\ndef analyze_scene(set_name, scene_dir):\n    scene = scene_dir.name\n    sparse_dir = scene_dir / \"train\" / \"sparse\" / \"0\"\n    train_images_dir = scene_dir / \"train\" / \"images\"\n    test_csv = scene_dir / \"test\" / \"test_poses.csv\"",
+        "detail": "scripts.eda_scenes",
+        "documentation": {}
+    },
+    {
+        "label": "analyze_scene",
+        "kind": 2,
+        "importPath": "scripts.eda_scenes",
+        "description": "scripts.eda_scenes",
+        "peekOfCode": "def analyze_scene(set_name, scene_dir):\n    scene = scene_dir.name\n    sparse_dir = scene_dir / \"train\" / \"sparse\" / \"0\"\n    train_images_dir = scene_dir / \"train\" / \"images\"\n    test_csv = scene_dir / \"test\" / \"test_poses.csv\"\n    result = {\"set\": set_name, \"scene\": scene}\n    n_train_files = len([p for p in train_images_dir.glob(\"*\") if p.is_file()])\n    result[\"n_train_files\"] = n_train_files\n    cameras = read_cameras_binary(sparse_dir / \"cameras.bin\")\n    images = read_images_binary(sparse_dir / \"images.bin\")",
+        "detail": "scripts.eda_scenes",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "scripts.eda_scenes",
+        "description": "scripts.eda_scenes",
+        "peekOfCode": "def main():\n    all_results = []\n    for set_name, set_dir in SETS.items():\n        for scene_dir in sorted(set_dir.iterdir()):\n            if not scene_dir.is_dir():\n                continue\n            if not (scene_dir / \"train\" / \"sparse\" / \"0\" / \"cameras.bin\").exists():\n                continue\n            print(f\"Processing {set_name}/{scene_dir.name} ...\")\n            try:",
+        "detail": "scripts.eda_scenes",
+        "documentation": {}
+    },
+    {
+        "label": "ROOT",
+        "kind": 5,
+        "importPath": "scripts.eda_scenes",
+        "description": "scripts.eda_scenes",
+        "peekOfCode": "ROOT = Path(r\"I:\\VAR 2026 Digital Twin\\data\\phase1\")\nOUT = Path(r\"I:\\VAR 2026 Digital Twin\\eda_output\")\nOUT.mkdir(exist_ok=True)\nSETS = {\n    \"public_set\": ROOT / \"public_set\",\n    \"private_set1\": ROOT / \"private_set1\",\n}\ndef w2c_camera_center(qvec, tvec):\n    R = qvec2rotmat(qvec)\n    return -R.T @ np.array(tvec)",
+        "detail": "scripts.eda_scenes",
+        "documentation": {}
+    },
+    {
+        "label": "OUT",
+        "kind": 5,
+        "importPath": "scripts.eda_scenes",
+        "description": "scripts.eda_scenes",
+        "peekOfCode": "OUT = Path(r\"I:\\VAR 2026 Digital Twin\\eda_output\")\nOUT.mkdir(exist_ok=True)\nSETS = {\n    \"public_set\": ROOT / \"public_set\",\n    \"private_set1\": ROOT / \"private_set1\",\n}\ndef w2c_camera_center(qvec, tvec):\n    R = qvec2rotmat(qvec)\n    return -R.T @ np.array(tvec)\ndef load_test_poses(csv_path):",
+        "detail": "scripts.eda_scenes",
+        "documentation": {}
+    },
+    {
+        "label": "SETS",
+        "kind": 5,
+        "importPath": "scripts.eda_scenes",
+        "description": "scripts.eda_scenes",
+        "peekOfCode": "SETS = {\n    \"public_set\": ROOT / \"public_set\",\n    \"private_set1\": ROOT / \"private_set1\",\n}\ndef w2c_camera_center(qvec, tvec):\n    R = qvec2rotmat(qvec)\n    return -R.T @ np.array(tvec)\ndef load_test_poses(csv_path):\n    rows = []\n    with open(csv_path, newline=\"\") as f:",
+        "detail": "scripts.eda_scenes",
+        "documentation": {}
+    },
+    {
+        "label": "image_files",
+        "kind": 2,
+        "importPath": "scripts.inspect_public_test",
+        "description": "scripts.inspect_public_test",
+        "peekOfCode": "def image_files(folder: Path) -> List[Path]:\n    return sorted(p for p in folder.iterdir() if p.is_file() and p.suffix.lower() in IMAGE_EXTENSIONS)\ndef distortion_summary(camera) -> Dict[str, object]:\n    p = camera.params.tolist()\n    if camera.model == \"SIMPLE_RADIAL\":\n        return {\"model\": camera.model, \"k1\": float(p[3])}\n    if camera.model == \"RADIAL\":\n        return {\"model\": camera.model, \"k1\": float(p[3]), \"k2\": float(p[4])}\n    if camera.model in {\"OPENCV\", \"OPENCV_FISHEYE\"}:\n        return {\"model\": camera.model, \"distortion\": [float(v) for v in p[4:]]}",
+        "detail": "scripts.inspect_public_test",
+        "documentation": {}
+    },
+    {
+        "label": "distortion_summary",
+        "kind": 2,
+        "importPath": "scripts.inspect_public_test",
+        "description": "scripts.inspect_public_test",
+        "peekOfCode": "def distortion_summary(camera) -> Dict[str, object]:\n    p = camera.params.tolist()\n    if camera.model == \"SIMPLE_RADIAL\":\n        return {\"model\": camera.model, \"k1\": float(p[3])}\n    if camera.model == \"RADIAL\":\n        return {\"model\": camera.model, \"k1\": float(p[3]), \"k2\": float(p[4])}\n    if camera.model in {\"OPENCV\", \"OPENCV_FISHEYE\"}:\n        return {\"model\": camera.model, \"distortion\": [float(v) for v in p[4:]]}\n    return {\"model\": camera.model, \"distortion\": [float(v) for v in p[4:]]}\ndef inspect_scene(scene: Path) -> dict:",
+        "detail": "scripts.inspect_public_test",
+        "documentation": {}
+    },
+    {
+        "label": "inspect_scene",
+        "kind": 2,
+        "importPath": "scripts.inspect_public_test",
+        "description": "scripts.inspect_public_test",
+        "peekOfCode": "def inspect_scene(scene: Path) -> dict:\n    train_files = image_files(scene / \"train\" / \"images\")\n    test_csv = scene / \"test\" / \"test_poses.csv\"\n    rows = list(csv.DictReader(test_csv.open(newline=\"\", encoding=\"utf-8-sig\")))\n    cameras = read_cameras_binary(scene / \"train\" / \"sparse\" / \"0\" / \"cameras.bin\")\n    registered = read_images_binary(scene / \"train\" / \"sparse\" / \"0\" / \"images.bin\")\n    points = read_points3D_binary(scene / \"train\" / \"sparse\" / \"0\" / \"points3D.bin\")\n    train_sizes = []\n    for path in train_files[: min(len(train_files), 40)]:\n        with Image.open(path) as im:",
+        "detail": "scripts.inspect_public_test",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "scripts.inspect_public_test",
+        "description": "scripts.inspect_public_test",
+        "peekOfCode": "def main() -> None:\n    parser = argparse.ArgumentParser()\n    parser.add_argument(\"--dataset-root\", type=Path, required=True)\n    parser.add_argument(\"--out\", type=Path, default=Path(\"dataset_report.json\"))\n    parser.add_argument(\"--scene-names\", nargs=\"*\", default=None)\n    args = parser.parse_args()\n    root = resolve_dataset_root(args.dataset_root)\n    scenes = discover_scenes(root, args.scene_names)\n    records = []\n    for scene in scenes:",
+        "detail": "scripts.inspect_public_test",
+        "documentation": {}
+    },
+    {
+        "label": "IMAGE_EXTENSIONS",
+        "kind": 5,
+        "importPath": "scripts.inspect_public_test",
+        "description": "scripts.inspect_public_test",
+        "peekOfCode": "IMAGE_EXTENSIONS = {\".jpg\", \".jpeg\", \".png\", \".webp\", \".bmp\", \".tif\", \".tiff\"}\ndef image_files(folder: Path) -> List[Path]:\n    return sorted(p for p in folder.iterdir() if p.is_file() and p.suffix.lower() in IMAGE_EXTENSIONS)\ndef distortion_summary(camera) -> Dict[str, object]:\n    p = camera.params.tolist()\n    if camera.model == \"SIMPLE_RADIAL\":\n        return {\"model\": camera.model, \"k1\": float(p[3])}\n    if camera.model == \"RADIAL\":\n        return {\"model\": camera.model, \"k1\": float(p[3]), \"k2\": float(p[4])}\n    if camera.model in {\"OPENCV\", \"OPENCV_FISHEYE\"}:",
+        "detail": "scripts.inspect_public_test",
+        "documentation": {}
+    },
+    {
+        "label": "CameraPose",
+        "kind": 6,
+        "importPath": "scripts.pose_loader",
+        "description": "scripts.pose_loader",
+        "peekOfCode": "class CameraPose(NamedTuple):\n    name: str\n    qvec: np.ndarray   # (4,) w,x,y,z -- world-to-camera rotation\n    tvec: np.ndarray   # (3,) world-to-camera translation\n    R: np.ndarray       # (3,3) world-to-camera rotation matrix, R = qvec2rotmat(qvec)\n    C: np.ndarray       # (3,) camera center in world space, C = -R^T @ tvec\n    fx: float\n    fy: float\n    cx: float\n    cy: float",
+        "detail": "scripts.pose_loader",
+        "documentation": {}
+    },
+    {
+        "label": "w2c_matrix",
+        "kind": 2,
+        "importPath": "scripts.pose_loader",
+        "description": "scripts.pose_loader",
+        "peekOfCode": "def w2c_matrix(pose: CameraPose) -> np.ndarray:\n    \"\"\"4x4 world-to-camera transform: x_cam = R @ x_world + t.\"\"\"\n    M = np.eye(4)\n    M[:3, :3] = pose.R\n    M[:3, 3] = pose.tvec\n    return M\ndef c2w_matrix(pose: CameraPose) -> np.ndarray:\n    \"\"\"4x4 camera-to-world transform: x_world = R^T @ x_cam + C.\"\"\"\n    M = np.eye(4)\n    M[:3, :3] = pose.R.T",
+        "detail": "scripts.pose_loader",
+        "documentation": {}
+    },
+    {
+        "label": "c2w_matrix",
+        "kind": 2,
+        "importPath": "scripts.pose_loader",
+        "description": "scripts.pose_loader",
+        "peekOfCode": "def c2w_matrix(pose: CameraPose) -> np.ndarray:\n    \"\"\"4x4 camera-to-world transform: x_world = R^T @ x_cam + C.\"\"\"\n    M = np.eye(4)\n    M[:3, :3] = pose.R.T\n    M[:3, 3] = pose.C\n    return M\ndef _camera_intrinsics(cam) -> tuple[float, float, float, float]:\n    \"\"\"Return (fx, fy, cx, cy). Dataset is SIMPLE_RADIAL-only (EDA_FINDINGS.md SS4):\n    params = [f, cx, cy, k] -- a single shared focal length, not separate fx/fy.\n    Unpacking positionally without this check would silently read k as cy for any",
+        "detail": "scripts.pose_loader",
+        "documentation": {}
+    },
+    {
+        "label": "load_train_poses",
+        "kind": 2,
+        "importPath": "scripts.pose_loader",
+        "description": "scripts.pose_loader",
+        "peekOfCode": "def load_train_poses(scene_dir: Path) -> dict[str, CameraPose]:\n    \"\"\"Load train camera poses from <scene_dir>/train/sparse/0/{cameras,images}.bin.\n    images.bin also contains test-image entries (EDA_FINDINGS.md SS3) -- this\n    filters to only the images actually present in <scene_dir>/train/images/.\n    \"\"\"\n    sparse_dir = scene_dir / \"train\" / \"sparse\" / \"0\"\n    cameras = read_cameras_binary(sparse_dir / \"cameras.bin\")\n    images = read_images_binary(sparse_dir / \"images.bin\")\n    train_names = {p.name for p in (scene_dir / \"train\" / \"images\").glob(\"*.JPG\")}\n    poses: dict[str, CameraPose] = {}",
+        "detail": "scripts.pose_loader",
+        "documentation": {}
+    },
+    {
+        "label": "load_test_poses",
+        "kind": 2,
+        "importPath": "scripts.pose_loader",
+        "description": "scripts.pose_loader",
+        "peekOfCode": "def load_test_poses(csv_path: Path) -> dict[str, CameraPose]:\n    \"\"\"Load test camera poses directly from test_poses.csv.\n    Already world-to-camera COLMAP convention (EDA_FINDINGS.md SS3) -- no transform\n    needed, unlike a naive implementation might assume.\n    \"\"\"\n    poses: dict[str, CameraPose] = {}\n    with open(csv_path, newline=\"\") as f:\n        for row in csv.DictReader(f):\n            qvec = np.array([float(row[\"qw\"]), float(row[\"qx\"]), float(row[\"qy\"]), float(row[\"qz\"])])\n            tvec = np.array([float(row[\"tx\"]), float(row[\"ty\"]), float(row[\"tz\"])])",
+        "detail": "scripts.pose_loader",
+        "documentation": {}
+    },
+    {
+        "label": "space",
+        "kind": 5,
+        "importPath": "scripts.pose_loader",
+        "description": "scripts.pose_loader",
+        "peekOfCode": "space = -R^T @ tvec. This file assumes that convention; it does not re-derive it.\n\"\"\"\nimport csv\nimport sys\nfrom pathlib import Path\nfrom typing import NamedTuple\nimport numpy as np\nsys.path.insert(0, str(Path(__file__).parent))\nfrom colmap_read import read_cameras_binary, read_images_binary, qvec2rotmat\nclass CameraPose(NamedTuple):",
+        "detail": "scripts.pose_loader",
+        "documentation": {}
+    },
+    {
+        "label": "CameraModel",
+        "kind": 6,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "class CameraModel(NamedTuple):\n    model_id: int\n    model_name: str\n    num_params: int\nclass ColmapCamera(NamedTuple):\n    id: int\n    model: str\n    width: int\n    height: int\n    params: np.ndarray",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "ColmapCamera",
+        "kind": 6,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "class ColmapCamera(NamedTuple):\n    id: int\n    model: str\n    width: int\n    height: int\n    params: np.ndarray\nclass ColmapImage(NamedTuple):\n    id: int\n    qvec: np.ndarray\n    tvec: np.ndarray",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "ColmapImage",
+        "kind": 6,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "class ColmapImage(NamedTuple):\n    id: int\n    qvec: np.ndarray\n    tvec: np.ndarray\n    camera_id: int\n    name: str\n    xys: np.ndarray\n    point3D_ids: np.ndarray\nclass Point3D(NamedTuple):\n    id: int",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "Point3D",
+        "kind": 6,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "class Point3D(NamedTuple):\n    id: int\n    xyz: np.ndarray\n    rgb: np.ndarray\n    error: float\n    image_ids: np.ndarray\n    point2D_idxs: np.ndarray\nCAMERA_MODELS = {\n    0: CameraModel(0, \"SIMPLE_PINHOLE\", 3),\n    1: CameraModel(1, \"PINHOLE\", 4),",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "RedistortMapCache",
+        "kind": 6,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "class RedistortMapCache:\n    def __init__(self):\n        self._cache: Dict[Tuple, Tuple[np.ndarray, np.ndarray]] = {}\n    def get(\n        self,\n        original_camera: ColmapCamera,\n        undistorted_camera: ColmapCamera,\n        out_fx: float,\n        out_fy: float,\n        out_cx: float,",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "CommandFailed",
+        "kind": 6,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "class CommandFailed(RuntimeError):\n    def __init__(self, cmd: Sequence[str], returncode: int, tail: str):\n        self.cmd = list(map(str, cmd))\n        self.returncode = int(returncode)\n        self.tail = tail\n        super().__init__(\n            f\"Command failed with exit code {returncode}: {' '.join(self.cmd)}\\n\"\n            f\"Last output lines:\\n{tail}\"\n        )\ndef run_command(",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "TrainConfig",
+        "kind": 6,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "class TrainConfig:\n    iterations: int = 30_000\n    data_device: str = \"cpu\"\n    lambda_dssim: float = 0.3\n    densification_interval: int = 200\n    densify_grad_threshold: float = 0.0002\n    msa_enabled: bool = True\n    msa_max_fold: int = 5\n    msa_split_phi: float = 1.6\n    msa_clone_offset: float = 0.25",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "read_cameras_binary",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def read_cameras_binary(path: Path) -> Dict[int, ColmapCamera]:\n    cameras: Dict[int, ColmapCamera] = {}\n    with path.open(\"rb\") as fid:\n        n = _read(fid, 8, \"Q\")[0]\n        for _ in range(n):\n            camera_id, model_id, width, height = _read(fid, 24, \"iiQQ\")\n            model = CAMERA_MODELS[model_id]\n            params = np.array(_read(fid, 8 * model.num_params, \"d\" * model.num_params), dtype=np.float64)\n            cameras[camera_id] = ColmapCamera(camera_id, model.model_name, int(width), int(height), params)\n    return cameras",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "write_cameras_binary",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def write_cameras_binary(cameras: Iterable[ColmapCamera], path: Path) -> None:\n    \"\"\"Write COLMAP cameras.bin with the original camera IDs/models.\"\"\"\n    cameras = list(cameras)\n    path.parent.mkdir(parents=True, exist_ok=True)\n    model_name_to_id = {m.model_name: m.model_id for m in CAMERA_MODELS.values()}\n    with path.open(\"wb\") as fid:\n        fid.write(struct.pack(\"<Q\", len(cameras)))\n        for cam in cameras:\n            model_id = model_name_to_id[cam.model]\n            fid.write(struct.pack(\"<iiQQ\", cam.id, model_id, cam.width, cam.height))",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "read_images_binary",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def read_images_binary(path: Path) -> Dict[int, ColmapImage]:\n    images: Dict[int, ColmapImage] = {}\n    with path.open(\"rb\") as fid:\n        n = _read(fid, 8, \"Q\")[0]\n        for _ in range(n):\n            props = _read(fid, 64, \"idddddddi\")\n            image_id = int(props[0])\n            qvec = np.array(props[1:5], dtype=np.float64)\n            tvec = np.array(props[5:8], dtype=np.float64)\n            camera_id = int(props[8])",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "write_images_binary",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def write_images_binary(images: Iterable[ColmapImage], path: Path) -> None:\n    images = list(images)\n    path.parent.mkdir(parents=True, exist_ok=True)\n    with path.open(\"wb\") as fid:\n        fid.write(struct.pack(\"<Q\", len(images)))\n        for im in images:\n            fid.write(struct.pack(\"<idddddddi\", im.id, *im.qvec.tolist(), *im.tvec.tolist(), im.camera_id))\n            fid.write(im.name.encode(\"utf-8\") + b\"\\x00\")\n            fid.write(struct.pack(\"<Q\", len(im.xys)))\n            for xy, pid in zip(im.xys, im.point3D_ids):",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "read_points3D_binary",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def read_points3D_binary(path: Path) -> Dict[int, Point3D]:\n    points: Dict[int, Point3D] = {}\n    with path.open(\"rb\") as fid:\n        n = _read(fid, 8, \"Q\")[0]\n        for _ in range(n):\n            props = _read(fid, 43, \"QdddBBBd\")\n            pid = int(props[0])\n            xyz = np.array(props[1:4], dtype=np.float64)\n            rgb = np.array(props[4:7], dtype=np.uint8)\n            error = float(props[7])",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "write_points3D_binary",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def write_points3D_binary(points: Iterable[Point3D], path: Path) -> None:\n    \"\"\"Write a consistent COLMAP points3D.bin model.\"\"\"\n    points = list(points)\n    path.parent.mkdir(parents=True, exist_ok=True)\n    with path.open(\"wb\") as fid:\n        fid.write(struct.pack(\"<Q\", len(points)))\n        for pt in points:\n            rgb = np.asarray(pt.rgb, dtype=np.uint8)\n            fid.write(struct.pack(\n                \"<QdddBBBd\", int(pt.id), float(pt.xyz[0]), float(pt.xyz[1]),",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "subset_sparse_model",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def subset_sparse_model(original_sparse: Path, output_sparse: Path, available_names: set) -> dict:\n    \"\"\"Create a fully consistent COLMAP model containing training images only.\n    The supplied HCM0181 images.bin has 371 registered cameras although only\n    240 training files are present.  Merely removing image records leaves\n    points3D tracks that reference missing image IDs and can make COLMAP's\n    image_undistorter fail or create an inconsistent reconstruction.\n    \"\"\"\n    cameras = read_cameras_binary(original_sparse / \"cameras.bin\")\n    images = read_images_binary(original_sparse / \"images.bin\")\n    points = read_points3D_binary(original_sparse / \"points3D.bin\")",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "qvec2rotmat",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def qvec2rotmat(qvec: Sequence[float]) -> np.ndarray:\n    w, x, y, z = qvec\n    return np.array([\n        [1 - 2*y*y - 2*z*z, 2*x*y - 2*z*w, 2*x*z + 2*y*w],\n        [2*x*y + 2*z*w, 1 - 2*x*x - 2*z*z, 2*y*z - 2*x*w],\n        [2*x*z - 2*y*w, 2*y*z + 2*x*w, 1 - 2*x*x - 2*y*y],\n    ], dtype=np.float64)\ndef camera_center(qvec: Sequence[float], tvec: Sequence[float]) -> np.ndarray:\n    R = qvec2rotmat(qvec)\n    return -R.T @ np.asarray(tvec, dtype=np.float64)",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "camera_center",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def camera_center(qvec: Sequence[float], tvec: Sequence[float]) -> np.ndarray:\n    R = qvec2rotmat(qvec)\n    return -R.T @ np.asarray(tvec, dtype=np.float64)\n# ---------------------------- Camera calibration ---------------------------\ndef camera_intrinsics(camera: ColmapCamera) -> Tuple[float, float, float, float]:\n    p = camera.params\n    if camera.model == \"SIMPLE_PINHOLE\":\n        f, cx, cy = p[:3]\n        return float(f), float(f), float(cx), float(cy)\n    if camera.model == \"PINHOLE\":",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "camera_intrinsics",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def camera_intrinsics(camera: ColmapCamera) -> Tuple[float, float, float, float]:\n    p = camera.params\n    if camera.model == \"SIMPLE_PINHOLE\":\n        f, cx, cy = p[:3]\n        return float(f), float(f), float(cx), float(cy)\n    if camera.model == \"PINHOLE\":\n        fx, fy, cx, cy = p[:4]\n        return float(fx), float(fy), float(cx), float(cy)\n    if camera.model in {\"SIMPLE_RADIAL\", \"RADIAL\", \"SIMPLE_RADIAL_FISHEYE\", \"RADIAL_FISHEYE\"}:\n        f, cx, cy = p[:3]",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "opencv_distortion",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def opencv_distortion(camera: ColmapCamera) -> Tuple[np.ndarray, bool]:\n    p = camera.params\n    if camera.model == \"SIMPLE_RADIAL\":\n        return np.array([p[3], 0.0, 0.0, 0.0, 0.0], dtype=np.float64), False\n    if camera.model == \"RADIAL\":\n        return np.array([p[3], p[4], 0.0, 0.0, 0.0], dtype=np.float64), False\n    if camera.model == \"OPENCV\":\n        return np.array([p[4], p[5], p[6], p[7], 0.0], dtype=np.float64), False\n    if camera.model == \"FULL_OPENCV\":\n        return np.array(p[4:12], dtype=np.float64), False",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "K_matrix",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def K_matrix(fx: float, fy: float, cx: float, cy: float) -> np.ndarray:\n    return np.array([[fx, 0.0, cx], [0.0, fy, cy], [0.0, 0.0, 1.0]], dtype=np.float64)\nclass RedistortMapCache:\n    def __init__(self):\n        self._cache: Dict[Tuple, Tuple[np.ndarray, np.ndarray]] = {}\n    def get(\n        self,\n        original_camera: ColmapCamera,\n        undistorted_camera: ColmapCamera,\n        out_fx: float,",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "redistort_render",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def redistort_render(\n    undistorted_rgb: np.ndarray,\n    original_camera: ColmapCamera,\n    undistorted_camera: ColmapCamera,\n    row: dict,\n    cache: RedistortMapCache,\n) -> np.ndarray:\n    out_w, out_h = int(float(row[\"width\"])), int(float(row[\"height\"]))\n    out_fx, out_fy = float(row[\"fx\"]), float(row[\"fy\"])\n    out_cx, out_cy = float(row[\"cx\"]), float(row[\"cy\"])",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "run_command",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def run_command(\n    cmd: Sequence[str], cwd: Optional[Path] = None, env: Optional[dict] = None,\n    log_path: Optional[Path] = None,\n) -> None:\n    \"\"\"Stream a command to the notebook and retain a diagnostic tail/log.\"\"\"\n    cmd = list(map(str, cmd))\n    print(\"$\", \" \".join(cmd), flush=True)\n    if log_path:\n        log_path.parent.mkdir(parents=True, exist_ok=True)\n    proc = subprocess.Popen(",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "write_filtered_ply",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def write_filtered_ply(\n    train_sparse: Path,\n    filtered_ply: Path,\n    track_length_min: int,\n    radius_multiplier: float,\n    point_error_max: float,\n    min_points: int = 40_000,\n) -> dict:\n    from plyfile import PlyData, PlyElement\n    points = read_points3D_binary(train_sparse / \"points3D.bin\")",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "prepare_scene",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def prepare_scene(\n    raw_scene: Path,\n    prepared_scene: Path,\n    gs_repo: Path,\n    filter_points: bool,\n    track_length_min: int,\n    radius_multiplier: float,\n    point_error_max: float,\n) -> Path:\n    done = prepared_scene / \".var_prepare_complete\"",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "checkpoint_iteration",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def checkpoint_iteration(path: Path) -> Optional[int]:\n    \"\"\"Return the integer in chkpnt<iteration>.pth, or None for unrelated files.\"\"\"\n    match = re.fullmatch(r\"chkpnt(\\d+)\\.pth\", path.name)\n    return int(match.group(1)) if match else None\ndef latest_checkpoint(model_dir: Path, before_iteration: Optional[int] = None) -> Optional[Path]:\n    \"\"\"Find the newest valid persistent GraphDeco checkpoint.\"\"\"\n    checkpoints = []\n    for p in model_dir.glob(\"chkpnt*.pth\"):\n        iteration = checkpoint_iteration(p)\n        if iteration is None:",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "latest_checkpoint",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def latest_checkpoint(model_dir: Path, before_iteration: Optional[int] = None) -> Optional[Path]:\n    \"\"\"Find the newest valid persistent GraphDeco checkpoint.\"\"\"\n    checkpoints = []\n    for p in model_dir.glob(\"chkpnt*.pth\"):\n        iteration = checkpoint_iteration(p)\n        if iteration is None:\n            continue\n        if before_iteration is None or iteration < before_iteration:\n            checkpoints.append((iteration, p))\n    if not checkpoints:",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "scheduled_iterations",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def scheduled_iterations(final_iteration: int, every: int, mandatory: Sequence[int] = ()) -> List[int]:\n    \"\"\"Create an ordered checkpoint/save schedule ending at final_iteration.\"\"\"\n    if final_iteration <= 0:\n        raise ValueError(\"final_iteration must be positive\")\n    if every <= 0:\n        raise ValueError(\"checkpoint/save interval must be positive\")\n    values = set(range(every, final_iteration + 1, every))\n    values.update(int(x) for x in mandatory if 0 < int(x) <= final_iteration)\n    values.add(final_iteration)\n    return sorted(values)",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "train_scene",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def train_scene(gs_repo: Path, prepared_scene: Path, model_dir: Path, cfg: TrainConfig) -> dict:\n    \"\"\"Train one scene with Drive-persistent checkpoints and automatic resume.\n    The model_dir should point to Google Drive. GraphDeco writes chkpnt*.pth\n    directly there, so a Colab disconnect does not erase the newest completed\n    checkpoint. On the next run, --start_checkpoint is populated automatically.\n    \"\"\"\n    final_ply = model_dir / \"point_cloud\" / f\"iteration_{cfg.iterations}\" / \"point_cloud.ply\"\n    meta_path = model_dir / \"var_training_meta.json\"\n    state_path = model_dir / \"var_training_state.json\"\n    desired = asdict(cfg)",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "install_gs_imports",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def install_gs_imports(gs_repo: Path):\n    if str(gs_repo) not in sys.path:\n        sys.path.insert(0, str(gs_repo))\n    import torch\n    from argparse import ArgumentParser\n    from arguments import PipelineParams\n    from gaussian_renderer import render\n    from scene import GaussianModel\n    from scene.cameras import Camera\n    from utils.graphics_utils import focal2fov",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "custom_projection_matrix",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def custom_projection_matrix(\n    torch_module,\n    znear: float, zfar: float,\n    fx: float, fy: float, cx: float, cy: float,\n    width: int, height: int,\n):\n    # Same convention as GraphDeco getProjectionMatrix, generalized to an\n    # off-centre principal point.\n    # GraphDeco maps NDC to pixels with ((ndc + 1) * size - 1) / 2.\n    # These terms preserve its half-pixel convention while adding the exact",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "build_render_camera",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def build_render_camera(\n    deps,\n    qvec: np.ndarray,\n    tvec: np.ndarray,\n    fx: float, fy: float, cx: float, cy: float,\n    width: int, height: int,\n    image_name: str,\n    uid: int,\n):\n    torch, _, _, _, _, Camera, focal2fov = deps",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "circular_samples",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def circular_samples(M: int = 6, radius: float = 0.38, peripheral_weight: float = 1.10):\n    if M <= 1:\n        return [(0.0, 0.0, 1.0)]\n    samples = [(0.0, 0.0, 1.0)]\n    for i in range(M - 1):\n        angle = 2.0 * math.pi * i / (M - 1)\n        samples.append((radius * math.cos(angle), radius * math.sin(angle), peripheral_weight))\n    total = sum(s[2] for s in samples)\n    return [(dx, dy, w / total) for dx, dy, w in samples]\ndef render_weighted(",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "render_weighted",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def render_weighted(\n    deps,\n    gaussians,\n    pipe,\n    background,\n    row: dict,\n    undist_cam: ColmapCamera,\n    samples: int,\n    radius: float,\n):",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "save_submission_image",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def save_submission_image(rgb: np.ndarray, path: Path) -> None:\n    path.parent.mkdir(parents=True, exist_ok=True)\n    image = Image.fromarray(rgb.astype(np.uint8), mode=\"RGB\")\n    suffix = path.suffix.lower()\n    if suffix in {\".jpg\", \".jpeg\"}:\n        # torchvision.save_image uses Pillow defaults (often quality=75), which\n        # needlessly lowers PSNR/SSIM. Use maximum-quality 4:4:4 JPEG.\n        image.save(path, format=\"JPEG\", quality=100, subsampling=0, optimize=False)\n    elif suffix == \".png\":\n        image.save(path, format=\"PNG\", compress_level=1)",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "map_original_to_undistorted_cameras",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def map_original_to_undistorted_cameras(\n    raw_scene: Path,\n    prepared_scene: Path,\n) -> Dict[int, int]:\n    \"\"\"Map original camera IDs to COLMAP-undistorted camera IDs by image names.\n    Most VAR scenes use one camera, but this also handles scenes with multiple\n    intrinsics by following the camera IDs attached to the same training image\n    before and after COLMAP image_undistorter.\n    \"\"\"\n    original_images = read_images_binary(raw_scene / \"train\" / \"sparse\" / \"0\" / \"images.bin\")",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "select_camera_pair",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def select_camera_pair(\n    row: dict,\n    original_cameras: Dict[int, ColmapCamera],\n    undistorted_cameras: Dict[int, ColmapCamera],\n    camera_mapping: Dict[int, int],\n) -> Tuple[ColmapCamera, ColmapCamera]:\n    original = min(original_cameras.values(), key=lambda c: _intrinsic_distance(c, row))\n    mapped_id = camera_mapping.get(original.id)\n    if mapped_id is not None and mapped_id in undistorted_cameras:\n        return original, undistorted_cameras[mapped_id]",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "render_scene",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def render_scene(\n    gs_repo: Path,\n    raw_scene: Path,\n    prepared_scene: Path,\n    model_dir: Path,\n    submission_dir: Path,\n    iteration: int,\n    weighted_samples: int,\n    sample_radius: float,\n    redistort_output: bool,",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "is_scene_directory",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def is_scene_directory(path: Path) -> bool:\n    return (\n        path.is_dir()\n        and (path / \"train\" / \"images\").is_dir()\n        and (path / \"train\" / \"sparse\" / \"0\" / \"cameras.bin\").is_file()\n        and (path / \"train\" / \"sparse\" / \"0\" / \"images.bin\").is_file()\n        and (path / \"train\" / \"sparse\" / \"0\" / \"points3D.bin\").is_file()\n        and (path / \"test\" / \"test_poses.csv\").is_file()\n    )\ndef resolve_dataset_root(path: Path) -> Path:",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "resolve_dataset_root",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def resolve_dataset_root(path: Path) -> Path:\n    \"\"\"Accept either public_test itself or its parent wrapper directory.\"\"\"\n    path = path.resolve()\n    if any(is_scene_directory(p) for p in path.iterdir() if p.is_dir()):\n        return path\n    candidates = [\n        p for p in path.iterdir()\n        if p.is_dir() and any(is_scene_directory(c) for c in p.iterdir() if c.is_dir())\n    ]\n    preferred = [p for p in candidates if p.name.lower() in {\"public_test\", \"public_set\", \"private_test\", \"private_set1\"}]",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "discover_scenes",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def discover_scenes(dataset_root: Path, scene_names: Optional[Sequence[str]] = None) -> List[Path]:\n    root = resolve_dataset_root(dataset_root)\n    allowed = set(scene_names or [])\n    scenes = []\n    for path in sorted(root.iterdir(), key=lambda p: p.name.lower()):\n        if path.name.startswith(\".\") or path.name == \"__MACOSX\":\n            continue\n        if not is_scene_directory(path):\n            if path.is_dir():\n                print(f\"[skip] not a valid VAR scene: {path}\")",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "validate_scene_outputs",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def validate_scene_outputs(raw_scene: Path, out_dir: Path) -> None:\n    rows = list(csv.DictReader((raw_scene / \"test\" / \"test_poses.csv\").open(newline=\"\", encoding=\"utf-8-sig\")))\n    expected = {r[\"image_name\"]: (int(float(r[\"width\"])), int(float(r[\"height\"]))) for r in rows}\n    actual = {p.name for p in out_dir.iterdir() if p.is_file()} if out_dir.is_dir() else set()\n    if set(expected) != actual:\n        raise RuntimeError(\n            f\"{raw_scene.name}: expected {len(expected)} files, got {len(actual)}; \"\n            f\"missing={sorted(set(expected)-actual)[:5]}, extra={sorted(actual-set(expected))[:5]}\"\n        )\n    for name, size in expected.items():",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "build_submission_zip",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def build_submission_zip(scenes: Sequence[Path], submission_root: Path, out_zip: Path) -> None:\n    if not scenes:\n        raise RuntimeError(\"No scenes to archive\")\n    for scene in scenes:\n        validate_scene_outputs(scene, submission_root / scene.name)\n    out_zip.parent.mkdir(parents=True, exist_ok=True)\n    if out_zip.exists():\n        out_zip.unlink()\n    with zipfile.ZipFile(out_zip, \"w\", compression=zipfile.ZIP_DEFLATED, compresslevel=6) as zf:\n        for scene in scenes:",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "evaluate_scenes",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def evaluate_scenes(\n    scenes: Sequence[Path],\n    submission_root: Path,\n    report_path: Path,\n    psnr_max: float = 50.0,\n) -> dict:\n    try:\n        import torch\n        import lpips\n        from skimage.metrics import peak_signal_noise_ratio, structural_similarity",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "write_run_manifest",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def write_run_manifest(\n    path: Path,\n    dataset_root: Path,\n    scenes: Sequence[Path],\n    cfg: TrainConfig,\n    args: argparse.Namespace,\n) -> None:\n    payload = {\n        \"dataset_root\": str(dataset_root),\n        \"scenes\": [p.name for p in scenes],",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "parse_args",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def parse_args() -> argparse.Namespace:\n    p = argparse.ArgumentParser(\n        description=\"Train/render every VAR scene directly under a public_test-style folder.\"\n    )\n    p.add_argument(\"--dataset-root\", type=Path, required=True,\n                   help=\"Folder containing scene folders directly, e.g. public_test/\")\n    p.add_argument(\"--gs-repo\", type=Path, required=True)\n    p.add_argument(\"--work-root\", type=Path, default=Path(\"/content/var_public_work\"),\n                   help=\"Local scratch/prepared-data root; safe to rebuild after Colab restart\")\n    p.add_argument(\"--checkpoint-root\", type=Path, default=None,",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "def main() -> None:\n    args = parse_args()\n    dataset_root = resolve_dataset_root(args.dataset_root)\n    gs_repo = args.gs_repo.resolve()\n    work_root = args.work_root.resolve()\n    experiment_name = args.experiment_name.strip().replace(\"/\", \"_\").replace(\"\\\\\", \"_\")\n    if not experiment_name:\n        raise ValueError(\"--experiment-name must not be empty\")\n    mode_msa = args.mode in {\"msa_density\", \"msa_full\"}\n    default_samples = 6 if args.mode == \"msa_full\" else 1",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "CAMERA_MODELS",
+        "kind": 5,
+        "importPath": "scripts.public_test_pipeline",
+        "description": "scripts.public_test_pipeline",
+        "peekOfCode": "CAMERA_MODELS = {\n    0: CameraModel(0, \"SIMPLE_PINHOLE\", 3),\n    1: CameraModel(1, \"PINHOLE\", 4),\n    2: CameraModel(2, \"SIMPLE_RADIAL\", 4),\n    3: CameraModel(3, \"RADIAL\", 5),\n    4: CameraModel(4, \"OPENCV\", 8),\n    5: CameraModel(5, \"OPENCV_FISHEYE\", 8),\n    6: CameraModel(6, \"FULL_OPENCV\", 12),\n    7: CameraModel(7, \"FOV\", 5),\n    8: CameraModel(8, \"SIMPLE_RADIAL_FISHEYE\", 4),",
+        "detail": "scripts.public_test_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "SceneScale",
+        "kind": 6,
+        "importPath": "scripts.scene_scale",
+        "description": "scripts.scene_scale",
+        "peekOfCode": "class SceneScale(NamedTuple):\n    center: np.ndarray    # (3,) scene center = camera-cluster centroid\n    radius: float          # scalar scene radius = half of filtered bbox diagonal\n    bbox_min: np.ndarray\n    bbox_max: np.ndarray\n    num_points_total: int\n    num_points_kept: int\ndef _bbox_diag(xyz: np.ndarray) -> float:\n    return float(np.linalg.norm(xyz.max(axis=0) - xyz.min(axis=0)))\ndef filter_points_by_percentile(points3D: dict, track_length_min: int = 3,",
+        "detail": "scripts.scene_scale",
+        "documentation": {}
+    },
+    {
+        "label": "filter_points_by_percentile",
+        "kind": 2,
+        "importPath": "scripts.scene_scale",
+        "description": "scripts.scene_scale",
+        "peekOfCode": "def filter_points_by_percentile(points3D: dict, track_length_min: int = 3,\n                                 percentile: tuple[float, float] = (1.0, 99.0)) -> np.ndarray:\n    \"\"\"Legacy/baseline filter (EDA_FINDINGS.md SS6's original suggestion).\n    Kept for comparison only -- validated in __main__ below to leave the bbox\n    still ~2.6-6x larger than the camera-cluster reference across 13 scenes.\n    Prefer filter_points_by_camera_distance for actual scene-scale use.\n    \"\"\"\n    xyz = np.array([p.xyz for p in points3D.values() if len(p.image_ids) >= track_length_min])\n    if len(xyz) == 0:\n        raise ValueError(f\"No points survive track_length >= {track_length_min}\")",
+        "detail": "scripts.scene_scale",
+        "documentation": {}
+    },
+    {
+        "label": "filter_points_by_camera_distance",
+        "kind": 2,
+        "importPath": "scripts.scene_scale",
+        "description": "scripts.scene_scale",
+        "peekOfCode": "def filter_points_by_camera_distance(points3D: dict, cam_centers: np.ndarray,\n                                      track_length_min: int = 3,\n                                      radius_multiplier: float = 1.5) -> np.ndarray:\n    \"\"\"Filter by track_length + distance from the camera-cluster centroid.\n    cam_centers are train camera world positions (pose_loader.CameraPose.C).\n    The camera cluster is the one part of the scene we know is geometrically\n    trustworthy (it's where the drone actually flew, per EDA_FINDINGS.md SS6),\n    so points farther than radius_multiplier x camera-cluster-radius from its\n    centroid are dropped as SfM outliers (sky / false matches).\n    \"\"\"",
+        "detail": "scripts.scene_scale",
+        "documentation": {}
+    },
+    {
+        "label": "compute_scene_scale",
+        "kind": 2,
+        "importPath": "scripts.scene_scale",
+        "description": "scripts.scene_scale",
+        "peekOfCode": "def compute_scene_scale(scene_dir: Path, track_length_min: int = 3,\n                         radius_multiplier: float = 1.5) -> SceneScale:\n    \"\"\"Compute 3DGS/NeRF-ready scene bounds from a filtered point cloud.\"\"\"\n    points3D = read_points3D_binary(scene_dir / \"train\" / \"sparse\" / \"0\" / \"points3D.bin\")\n    train_poses = load_train_poses(scene_dir)\n    cam_centers = np.array([p.C for p in train_poses.values()])\n    filtered_xyz = filter_points_by_camera_distance(\n        points3D, cam_centers, track_length_min, radius_multiplier\n    )\n    bbox_min = filtered_xyz.min(axis=0)",
+        "detail": "scripts.scene_scale",
+        "documentation": {}
+    },
+    {
+        "label": "ROOT",
+        "kind": 5,
+        "importPath": "scripts.scene_scale",
+        "description": "scripts.scene_scale",
+        "peekOfCode": "ROOT = Path(r\"I:\\VAR 2026 Digital Twin\\data\\phase1\")\nOUT = Path(r\"I:\\VAR 2026 Digital Twin\\eda_output\")\nclass SceneScale(NamedTuple):\n    center: np.ndarray    # (3,) scene center = camera-cluster centroid\n    radius: float          # scalar scene radius = half of filtered bbox diagonal\n    bbox_min: np.ndarray\n    bbox_max: np.ndarray\n    num_points_total: int\n    num_points_kept: int\ndef _bbox_diag(xyz: np.ndarray) -> float:",
+        "detail": "scripts.scene_scale",
+        "documentation": {}
+    },
+    {
+        "label": "OUT",
+        "kind": 5,
+        "importPath": "scripts.scene_scale",
+        "description": "scripts.scene_scale",
+        "peekOfCode": "OUT = Path(r\"I:\\VAR 2026 Digital Twin\\eda_output\")\nclass SceneScale(NamedTuple):\n    center: np.ndarray    # (3,) scene center = camera-cluster centroid\n    radius: float          # scalar scene radius = half of filtered bbox diagonal\n    bbox_min: np.ndarray\n    bbox_max: np.ndarray\n    num_points_total: int\n    num_points_kept: int\ndef _bbox_diag(xyz: np.ndarray) -> float:\n    return float(np.linalg.norm(xyz.max(axis=0) - xyz.min(axis=0)))",
+        "detail": "scripts.scene_scale",
+        "documentation": {}
+    }
+]

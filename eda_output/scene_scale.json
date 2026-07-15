@@ -1,0 +1,132 @@
+{
+  "hcm0031": {
+    "full_bbox_diag": 255.60770728284834,
+    "percentile_only_diag": 83.118735183196,
+    "camera_distance_filtered_diag": 32.50636011467293,
+    "camera_cluster_diag": 25.26921495350813,
+    "camdist_over_camera_ratio": 1.2864016620413474,
+    "percentile_over_camera_ratio": 3.289327956413486,
+    "num_points_total": 211262,
+    "num_points_kept": 111017
+  },
+  "hcm0034": {
+    "full_bbox_diag": 197.61136767736073,
+    "percentile_only_diag": 78.39715423799318,
+    "camera_distance_filtered_diag": 35.101394315599684,
+    "camera_cluster_diag": 21.764400130029472,
+    "camdist_over_camera_ratio": 1.6127894224462667,
+    "percentile_over_camera_ratio": 3.602082013270127,
+    "num_points_total": 181413,
+    "num_points_kept": 109686
+  },
+  "HCM0181": {
+    "full_bbox_diag": 230.78240704535978,
+    "percentile_only_diag": 82.20768004081184,
+    "camera_distance_filtered_diag": 34.78209935701408,
+    "camera_cluster_diag": 22.921343458644987,
+    "camdist_over_camera_ratio": 1.517454656170937,
+    "percentile_over_camera_ratio": 3.586512291006507,
+    "num_points_total": 224928,
+    "num_points_kept": 125858
+  },
+  "HCM0193": {
+    "full_bbox_diag": 227.67288005304192,
+    "percentile_only_diag": 93.00812168072997,
+    "camera_distance_filtered_diag": 26.09810559835123,
+    "camera_cluster_diag": 15.407193802052753,
+    "camdist_over_camera_ratio": 1.6938909144424528,
+    "percentile_over_camera_ratio": 6.036668511844005,
+    "num_points_total": 214593,
+    "num_points_kept": 88762
+  },
+  "HCM0204": {
+    "full_bbox_diag": 200.62595561290146,
+    "percentile_only_diag": 61.144859550967816,
+    "camera_distance_filtered_diag": 42.507969184374986,
+    "camera_cluster_diag": 21.442213453386987,
+    "camdist_over_camera_ratio": 1.982443150133853,
+    "percentile_over_camera_ratio": 2.8516113639055973,
+    "num_points_total": 251715,
+    "num_points_kept": 198518
+  },
+  "HCM0249": {
+    "full_bbox_diag": 238.61793480202903,
+    "percentile_only_diag": 86.58302249741118,
+    "camera_distance_filtered_diag": 32.63695918051126,
+    "camera_cluster_diag": 23.973030561035806,
+    "camdist_over_camera_ratio": 1.361403144146374,
+    "percentile_over_camera_ratio": 3.611684483401842,
+    "num_points_total": 165726,
+    "num_points_kept": 76708
+  },
+  "HCM0254": {
+    "full_bbox_diag": 168.14495469610682,
+    "percentile_only_diag": 61.059078495900025,
+    "camera_distance_filtered_diag": 36.5242211125267,
+    "camera_cluster_diag": 23.801500009843565,
+    "camdist_over_camera_ratio": 1.5345344241926524,
+    "percentile_over_camera_ratio": 2.5653458173076436,
+    "num_points_total": 176590,
+    "num_points_kept": 128969
+  },
+  "HCM0276": {
+    "full_bbox_diag": 176.76079430705096,
+    "percentile_only_diag": 69.94361057332476,
+    "camera_distance_filtered_diag": 38.21038703697868,
+    "camera_cluster_diag": 25.03185390028994,
+    "camdist_over_camera_ratio": 1.5264705198897033,
+    "percentile_over_camera_ratio": 2.794184196341711,
+    "num_points_total": 220581,
+    "num_points_kept": 158537
+  },
+  "HCM1439": {
+    "full_bbox_diag": 195.91161806480773,
+    "percentile_only_diag": 86.80926257252355,
+    "camera_distance_filtered_diag": 34.15741996202195,
+    "camera_cluster_diag": 22.724627275964096,
+    "camdist_over_camera_ratio": 1.5031014391224076,
+    "percentile_over_camera_ratio": 3.820052206723846,
+    "num_points_total": 48347,
+    "num_points_kept": 30133
+  },
+  "HNI0131": {
+    "full_bbox_diag": 309.65721036614764,
+    "percentile_only_diag": 81.68151959922032,
+    "camera_distance_filtered_diag": 41.872487215265586,
+    "camera_cluster_diag": 28.523175629157482,
+    "camdist_over_camera_ratio": 1.468016316263955,
+    "percentile_over_camera_ratio": 2.8636895365788915,
+    "num_points_total": 147464,
+    "num_points_kept": 83806
+  },
+  "HNI0265": {
+    "full_bbox_diag": 366.1352151187841,
+    "percentile_only_diag": 103.61276649967341,
+    "camera_distance_filtered_diag": 32.661575999984095,
+    "camera_cluster_diag": 24.032474612358904,
+    "camdist_over_camera_ratio": 1.3590600438286784,
+    "percentile_over_camera_ratio": 4.311364858215211,
+    "num_points_total": 83992,
+    "num_points_kept": 37791
+  },
+  "HNI0366": {
+    "full_bbox_diag": 273.5451164033546,
+    "percentile_only_diag": 77.67529974056806,
+    "camera_distance_filtered_diag": 39.796746788681226,
+    "camera_cluster_diag": 25.460734412213117,
+    "camdist_over_camera_ratio": 1.5630635842771035,
+    "percentile_over_camera_ratio": 3.050787871354898,
+    "num_points_total": 145502,
+    "num_points_kept": 101734
+  },
+  "HNI0437": {
+    "full_bbox_diag": 213.4310018046389,
+    "percentile_only_diag": 69.21357264654074,
+    "camera_distance_filtered_diag": 31.57605834059823,
+    "camera_cluster_diag": 21.121479844512955,
+    "camdist_over_camera_ratio": 1.4949737695013459,
+    "percentile_over_camera_ratio": 3.276928186664032,
+    "num_points_total": 115026,
+    "num_points_kept": 84012
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "public_set/hcm0031": {
+    "n_rows": 50,
+    "n_found_in_bin": 50,
+    "n_exact_match": 50,
+    "max_qdiff": 0.0,
+    "max_tdiff": 0.0
+  },
+  "public_set/hcm0034": {
+    "n_rows": 60,
+    "n_found_in_bin": 60,
+    "n_exact_match": 60,
+    "max_qdiff": 0.0,
+    "max_tdiff": 0.0
+  },
+  "public_set/HCM0181": {
+    "n_rows": 60,
+    "n_found_in_bin": 60,
+    "n_exact_match": 60,
+    "max_qdiff": 0.0,
+    "max_tdiff": 0.0
+  },
+  "public_set/HCM0193": {
+    "n_rows": 60,
+    "n_found_in_bin": 60,
+    "n_exact_match": 60,
+    "max_qdiff": 0.0,
+    "max_tdiff": 0.0
+  },
+  "public_set/HCM0204": {
+    "n_rows": 60,
+    "n_found_in_bin": 60,
+    "n_exact_match": 60,
+    "max_qdiff": 0.0,
+    "max_tdiff": 0.0
+  },
+  "private_set1/HCM0249": {
+    "n_rows": 60,
+    "n_found_in_bin": 60,
+    "n_exact_match": 60,
+    "max_qdiff": 0.0,
+    "max_tdiff": 0.0
+  },
+  "private_set1/HCM0254": {
+    "n_rows": 60,
+    "n_found_in_bin": 60,
+    "n_exact_match": 60,
+    "max_qdiff": 0.0,
+    "max_tdiff": 0.0
+  },
+  "private_set1/HCM0276": {
+    "n_rows": 60,
+    "n_found_in_bin": 60,
+    "n_exact_match": 60,
+    "max_qdiff": 0.0,
+    "max_tdiff": 0.0
+  },
+  "private_set1/HCM1439": {
+    "n_rows": 26,
+    "n_found_in_bin": 26,
+    "n_exact_match": 26,
+    "max_qdiff": 0.0,
+    "max_tdiff": 0.0
+  },
+  "private_set1/HNI0131": {
+    "n_rows": 60,
+    "n_found_in_bin": 60,
+    "n_exact_match": 60,
+    "max_qdiff": 0.0,
+    "max_tdiff": 0.0
+  },
+  "private_set1/HNI0265": {
+    "n_rows": 52,
+    "n_found_in_bin": 52,
+    "n_exact_match": 52,
+    "max_qdiff": 0.0,
+    "max_tdiff": 0.0
+  },
+  "private_set1/HNI0366": {
+    "n_rows": 60,
+    "n_found_in_bin": 60,
+    "n_exact_match": 60,
+    "max_qdiff": 0.0,
+    "max_tdiff": 0.0
+  },
+  "private_set1/HNI0437": {
+    "n_rows": 56,
+    "n_found_in_bin": 56,
+    "n_exact_match": 56,
+    "max_qdiff": 0.0,
+    "max_tdiff": 0.0
+  }
+}

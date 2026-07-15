@@ -1,0 +1,93 @@
+{
+  "public_set/hcm0031": {
+    "n_train_files": 200,
+    "n_train_registered": 200,
+    "n_train_missing": 0,
+    "true_registration_rate": 1.0,
+    "n_images_bin_total": 388
+  },
+  "public_set/hcm0034": {
+    "n_train_files": 240,
+    "n_train_registered": 240,
+    "n_train_missing": 0,
+    "true_registration_rate": 1.0,
+    "n_images_bin_total": 337
+  },
+  "public_set/HCM0181": {
+    "n_train_files": 240,
+    "n_train_registered": 240,
+    "n_train_missing": 0,
+    "true_registration_rate": 1.0,
+    "n_images_bin_total": 371
+  },
+  "public_set/HCM0193": {
+    "n_train_files": 240,
+    "n_train_registered": 240,
+    "n_train_missing": 0,
+    "true_registration_rate": 1.0,
+    "n_images_bin_total": 397
+  },
+  "public_set/HCM0204": {
+    "n_train_files": 240,
+    "n_train_registered": 240,
+    "n_train_missing": 0,
+    "true_registration_rate": 1.0,
+    "n_images_bin_total": 409
+  },
+  "private_set1/HCM0249": {
+    "n_train_files": 240,
+    "n_train_registered": 240,
+    "n_train_missing": 0,
+    "true_registration_rate": 1.0,
+    "n_images_bin_total": 306
+  },
+  "private_set1/HCM0254": {
+    "n_train_files": 240,
+    "n_train_registered": 240,
+    "n_train_missing": 0,
+    "true_registration_rate": 1.0,
+    "n_images_bin_total": 341
+  },
+  "private_set1/HCM0276": {
+    "n_train_files": 240,
+    "n_train_registered": 240,
+    "n_train_missing": 0,
+    "true_registration_rate": 1.0,
+    "n_images_bin_total": 372
+  },
+  "private_set1/HCM1439": {
+    "n_train_files": 103,
+    "n_train_registered": 103,
+    "n_train_missing": 0,
+    "true_registration_rate": 1.0,
+    "n_images_bin_total": 129
+  },
+  "private_set1/HNI0131": {
+    "n_train_files": 240,
+    "n_train_registered": 240,
+    "n_train_missing": 0,
+    "true_registration_rate": 1.0,
+    "n_images_bin_total": 466
+  },
+  "private_set1/HNI0265": {
+    "n_train_files": 205,
+    "n_train_registered": 205,
+    "n_train_missing": 0,
+    "true_registration_rate": 1.0,
+    "n_images_bin_total": 257
+  },
+  "private_set1/HNI0366": {
+    "n_train_files": 240,
+    "n_train_registered": 240,
+    "n_train_missing": 0,
+    "true_registration_rate": 1.0,
+    "n_images_bin_total": 357
+  },
+  "private_set1/HNI0437": {
+    "n_train_files": 224,
+    "n_train_registered": 224,
+    "n_train_missing": 0,
+    "true_registration_rate": 1.0,
+    "n_images_bin_total": 280
+  }
+}

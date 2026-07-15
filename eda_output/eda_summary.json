@@ -1,0 +1,977 @@
+[
+  {
+    "set": "public_set",
+    "scene": "hcm0031",
+    "n_train_files": 200,
+    "n_registered": 388,
+    "registration_rate": 1.94,
+    "n_distinct_train_cameras": 1,
+    "train_intrinsics_sample": [
+      {
+        "model": "SIMPLE_RADIAL",
+        "width": 1320,
+        "height": 989,
+        "params": [
+          925.68,
+          660.0,
+          494.5,
+          0.01
+        ]
+      }
+    ],
+    "train_center_bbox_min": [
+      -7.715,
+      -9.986,
+      -9.391
+    ],
+    "train_center_bbox_max": [
+      7.567,
+      4.343,
+      5.246
+    ],
+    "n_points3D": 211262,
+    "points3D_bbox_min": [
+      -106.8,
+      -74.916,
+      -44.1
+    ],
+    "points3D_bbox_max": [
+      65.993,
+      85.8,
+      54.125
+    ],
+    "points3D_centroid": [
+      -0.42,
+      4.881,
+      7.103
+    ],
+    "scene_bbox_diag": 255.608,
+    "n_test_poses": 50,
+    "test_intrinsics_sample": [
+      {
+        "fx": 925.68,
+        "fy": 925.68,
+        "cx": 660.0,
+        "cy": 494.5,
+        "width": 1320,
+        "height": 989
+      }
+    ],
+    "n_distinct_test_intrinsics": 1,
+    "train_dist_to_centroid_median": 3.1,
+    "test_w2c_dist_to_centroid_median": 3.037,
+    "test_asis_dist_to_centroid_median": 3.424,
+    "convention_guess": "w2c (COLMAP standard)",
+    "convention_confidence_ratio": 5.07,
+    "n_test_outside_train_bbox_5pct_margin": 0,
+    "pct_test_outside_train_bbox": 0.0,
+    "sample_train_image_actual_size": [
+      1320,
+      989
+    ],
+    "cameras_bin_size": [
+      1320,
+      989
+    ]
+  },
+  {
+    "set": "public_set",
+    "scene": "hcm0034",
+    "n_train_files": 240,
+    "n_registered": 337,
+    "registration_rate": 1.4042,
+    "n_distinct_train_cameras": 1,
+    "train_intrinsics_sample": [
+      {
+        "model": "SIMPLE_RADIAL",
+        "width": 1320,
+        "height": 989,
+        "params": [
+          926.12,
+          660.0,
+          494.5,
+          0.01
+        ]
+      }
+    ],
+    "train_center_bbox_min": [
+      -7.503,
+      -9.262,
+      -8.29
+    ],
+    "train_center_bbox_max": [
+      7.653,
+      3.74,
+      4.061
+    ],
+    "n_points3D": 181413,
+    "points3D_bbox_min": [
+      -70.992,
+      -53.523,
+      -31.732
+    ],
+    "points3D_bbox_max": [
+      70.515,
+      63.233,
+      41.713
+    ],
+    "points3D_centroid": [
+      0.135,
+      4.569,
+      6.823
+    ],
+    "scene_bbox_diag": 197.611,
+    "n_test_poses": 60,
+    "test_intrinsics_sample": [
+      {
+        "fx": 926.12,
+        "fy": 926.12,
+        "cx": 660.0,
+        "cy": 494.5,
+        "width": 1320,
+        "height": 989
+      }
+    ],
+    "n_distinct_test_intrinsics": 1,
+    "train_dist_to_centroid_median": 3.039,
+    "test_w2c_dist_to_centroid_median": 2.992,
+    "test_asis_dist_to_centroid_median": 2.86,
+    "convention_guess": "w2c (COLMAP standard)",
+    "convention_confidence_ratio": 3.81,
+    "n_test_outside_train_bbox_5pct_margin": 0,
+    "pct_test_outside_train_bbox": 0.0,
+    "sample_train_image_actual_size": [
+      1320,
+      989
+    ],
+    "cameras_bin_size": [
+      1320,
+      989
+    ]
+  },
+  {
+    "set": "public_set",
+    "scene": "HCM0181",
+    "n_train_files": 240,
+    "n_registered": 371,
+    "registration_rate": 1.5458,
+    "n_distinct_train_cameras": 1,
+    "train_intrinsics_sample": [
+      {
+        "model": "SIMPLE_RADIAL",
+        "width": 1320,
+        "height": 989,
+        "params": [
+          926.44,
+          660.0,
+          494.5,
+          0.01
+        ]
+      }
+    ],
+    "train_center_bbox_min": [
+      -7.133,
+      -9.194,
+      -8.167
+    ],
+    "train_center_bbox_max": [
+      7.43,
+      4.055,
+      5.077
+    ],
+    "n_points3D": 224928,
+    "points3D_bbox_min": [
+      -82.496,
+      -67.931,
+      -38.28
+    ],
+    "points3D_bbox_max": [
+      64.535,
+      86.043,
+      50.793
+    ],
+    "points3D_centroid": [
+      0.404,
+      3.579,
+      8.012
+    ],
+    "scene_bbox_diag": 230.782,
+    "n_test_poses": 60,
+    "test_intrinsics_sample": [
+      {
+        "fx": 926.44,
+        "fy": 926.44,
+        "cx": 660.0,
+        "cy": 494.5,
+        "width": 1320,
+        "height": 989
+      }
+    ],
+    "n_distinct_test_intrinsics": 1,
+    "train_dist_to_centroid_median": 3.139,
+    "test_w2c_dist_to_centroid_median": 3.278,
+    "test_asis_dist_to_centroid_median": 2.87,
+    "convention_guess": "w2c (COLMAP standard)",
+    "convention_confidence_ratio": 1.94,
+    "n_test_outside_train_bbox_5pct_margin": 0,
+    "pct_test_outside_train_bbox": 0.0,
+    "sample_train_image_actual_size": [
+      1320,
+      989
+    ],
+    "cameras_bin_size": [
+      1320,
+      989
+    ]
+  },
+  {
+    "set": "public_set",
+    "scene": "HCM0193",
+    "n_train_files": 240,
+    "n_registered": 397,
+    "registration_rate": 1.6542,
+    "n_distinct_train_cameras": 1,
+    "train_intrinsics_sample": [
+      {
+        "model": "SIMPLE_RADIAL",
+        "width": 1320,
+        "height": 989,
+        "params": [
+          925.18,
+          660.0,
+          494.5,
+          0.01
+        ]
+      }
+    ],
+    "train_center_bbox_min": [
+      -7.164,
+      -9.051,
+      -8.381
+    ],
+    "train_center_bbox_max": [
+      6.942,
+      4.852,
+      5.756
+    ],
+    "n_points3D": 214593,
+    "points3D_bbox_min": [
+      -83.184,
+      -78.116,
+      -30.748
+    ],
+    "points3D_bbox_max": [
+      73.901,
+      60.9,
+      57.762
+    ],
+    "points3D_centroid": [
+      -0.823,
+      5.141,
+      7.484
+    ],
+    "scene_bbox_diag": 227.673,
+    "n_test_poses": 60,
+    "test_intrinsics_sample": [
+      {
+        "fx": 925.18,
+        "fy": 925.18,
+        "cx": 660.0,
+        "cy": 494.5,
+        "width": 1320,
+        "height": 989
+      }
+    ],
+    "n_distinct_test_intrinsics": 1,
+    "train_dist_to_centroid_median": 3.218,
+    "test_w2c_dist_to_centroid_median": 2.96,
+    "test_asis_dist_to_centroid_median": 2.839,
+    "convention_guess": "w2c (COLMAP standard)",
+    "convention_confidence_ratio": 1.47,
+    "n_test_outside_train_bbox_5pct_margin": 0,
+    "pct_test_outside_train_bbox": 0.0,
+    "sample_train_image_actual_size": [
+      1320,
+      989
+    ],
+    "cameras_bin_size": [
+      1320,
+      989
+    ]
+  },
+  {
+    "set": "public_set",
+    "scene": "HCM0204",
+    "n_train_files": 240,
+    "n_registered": 409,
+    "registration_rate": 1.7042,
+    "n_distinct_train_cameras": 1,
+    "train_intrinsics_sample": [
+      {
+        "model": "SIMPLE_RADIAL",
+        "width": 1320,
+        "height": 989,
+        "params": [
+          925.51,
+          660.0,
+          494.5,
+          0.01
+        ]
+      }
+    ],
+    "train_center_bbox_min": [
+      -6.632,
+      -8.365,
+      -7.653
+    ],
+    "train_center_bbox_max": [
+      7.496,
+      6.525,
+      4.437
+    ],
+    "n_points3D": 251715,
+    "points3D_bbox_min": [
+      -93.622,
+      -46.796,
+      -27.972
+    ],
+    "points3D_bbox_max": [
+      63.929,
+      59.167,
+      36.839
+    ],
+    "points3D_centroid": [
+      0.014,
+      2.088,
+      5.848
+    ],
+    "scene_bbox_diag": 200.626,
+    "n_test_poses": 60,
+    "test_intrinsics_sample": [
+      {
+        "fx": 925.51,
+        "fy": 925.51,
+        "cx": 660.0,
+        "cy": 494.5,
+        "width": 1320,
+        "height": 989
+      }
+    ],
+    "n_distinct_test_intrinsics": 1,
+    "train_dist_to_centroid_median": 2.858,
+    "test_w2c_dist_to_centroid_median": 2.93,
+    "test_asis_dist_to_centroid_median": 3.071,
+    "convention_guess": "w2c (COLMAP standard)",
+    "convention_confidence_ratio": 2.95,
+    "n_test_outside_train_bbox_5pct_margin": 0,
+    "pct_test_outside_train_bbox": 0.0,
+    "sample_train_image_actual_size": [
+      1320,
+      989
+    ],
+    "cameras_bin_size": [
+      1320,
+      989
+    ]
+  },
+  {
+    "set": "private_set1",
+    "scene": "HCM0249",
+    "n_train_files": 240,
+    "n_registered": 306,
+    "registration_rate": 1.275,
+    "n_distinct_train_cameras": 1,
+    "train_intrinsics_sample": [
+      {
+        "model": "SIMPLE_RADIAL",
+        "width": 1320,
+        "height": 989,
+        "params": [
+          928.2,
+          660.0,
+          494.5,
+          0.01
+        ]
+      }
+    ],
+    "train_center_bbox_min": [
+      -8.087,
+      -9.331,
+      -7.926
+    ],
+    "train_center_bbox_max": [
+      8.014,
+      4.36,
+      3.582
+    ],
+    "n_points3D": 165726,
+    "points3D_bbox_min": [
+      -71.826,
+      -72.261,
+      -34.372
+    ],
+    "points3D_bbox_max": [
+      91.673,
+      76.388,
+      55.684
+    ],
+    "points3D_centroid": [
+      -0.488,
+      4.704,
+      7.836
+    ],
+    "scene_bbox_diag": 238.618,
+    "n_test_poses": 60,
+    "test_intrinsics_sample": [
+      {
+        "fx": 928.2,
+        "fy": 928.2,
+        "cx": 660.0,
+        "cy": 494.5,
+        "width": 1320,
+        "height": 989
+      }
+    ],
+    "n_distinct_test_intrinsics": 1,
+    "train_dist_to_centroid_median": 3.42,
+    "test_w2c_dist_to_centroid_median": 3.215,
+    "test_asis_dist_to_centroid_median": 2.958,
+    "convention_guess": "w2c (COLMAP standard)",
+    "convention_confidence_ratio": 2.25,
+    "n_test_outside_train_bbox_5pct_margin": 0,
+    "pct_test_outside_train_bbox": 0.0,
+    "sample_train_image_actual_size": [
+      1320,
+      989
+    ],
+    "cameras_bin_size": [
+      1320,
+      989
+    ]
+  },
+  {
+    "set": "private_set1",
+    "scene": "HCM0254",
+    "n_train_files": 240,
+    "n_registered": 341,
+    "registration_rate": 1.4208,
+    "n_distinct_train_cameras": 1,
+    "train_intrinsics_sample": [
+      {
+        "model": "SIMPLE_RADIAL",
+        "width": 1320,
+        "height": 989,
+        "params": [
+          926.36,
+          660.0,
+          494.5,
+          0.01
+        ]
+      }
+    ],
+    "train_center_bbox_min": [
+      -7.815,
+      -9.532,
+      -8.434
+    ],
+    "train_center_bbox_max": [
+      7.971,
+      4.07,
+      3.471
+    ],
+    "n_points3D": 176590,
+    "points3D_bbox_min": [
+      -68.695,
+      -37.515,
+      -25.434
+    ],
+    "points3D_bbox_max": [
+      60.089,
+      56.188,
+      28.486
+    ],
+    "points3D_centroid": [
+      0.807,
+      3.475,
+      5.796
+    ],
+    "scene_bbox_diag": 168.145,
+    "n_test_poses": 60,
+    "test_intrinsics_sample": [
+      {
+        "fx": 926.36,
+        "fy": 926.36,
+        "cx": 660.0,
+        "cy": 494.5,
+        "width": 1320,
+        "height": 989
+      }
+    ],
+    "n_distinct_test_intrinsics": 1,
+    "train_dist_to_centroid_median": 3.192,
+    "test_w2c_dist_to_centroid_median": 3.551,
+    "test_asis_dist_to_centroid_median": 3.37,
+    "convention_guess": "as-is (tvec = world pos, unusual)",
+    "convention_confidence_ratio": 2.01,
+    "n_test_outside_train_bbox_5pct_margin": 0,
+    "pct_test_outside_train_bbox": 0.0,
+    "sample_train_image_actual_size": [
+      1320,
+      989
+    ],
+    "cameras_bin_size": [
+      1320,
+      989
+    ]
+  },
+  {
+    "set": "private_set1",
+    "scene": "HCM0276",
+    "n_train_files": 240,
+    "n_registered": 372,
+    "registration_rate": 1.55,
+    "n_distinct_train_cameras": 1,
+    "train_intrinsics_sample": [
+      {
+        "model": "SIMPLE_RADIAL",
+        "width": 1320,
+        "height": 989,
+        "params": [
+          925.68,
+          660.0,
+          494.5,
+          0.01
+        ]
+      }
+    ],
+    "train_center_bbox_min": [
+      -7.833,
+      -9.802,
+      -8.697
+    ],
+    "train_center_bbox_max": [
+      8.238,
+      4.22,
+      4.411
+    ],
+    "n_points3D": 220581,
+    "points3D_bbox_min": [
+      -67.595,
+      -45.366,
+      -27.165
+    ],
+    "points3D_bbox_max": [
+      61.647,
+      59.732,
+      31.957
+    ],
+    "points3D_centroid": [
+      0.422,
+      4.155,
+      5.916
+    ],
+    "scene_bbox_diag": 176.761,
+    "n_test_poses": 60,
+    "test_intrinsics_sample": [
+      {
+        "fx": 925.68,
+        "fy": 925.68,
+        "cx": 660.0,
+        "cy": 494.5,
+        "width": 1320,
+        "height": 989
+      }
+    ],
+    "n_distinct_test_intrinsics": 1,
+    "train_dist_to_centroid_median": 3.235,
+    "test_w2c_dist_to_centroid_median": 3.104,
+    "test_asis_dist_to_centroid_median": 3.049,
+    "convention_guess": "w2c (COLMAP standard)",
+    "convention_confidence_ratio": 1.41,
+    "n_test_outside_train_bbox_5pct_margin": 0,
+    "pct_test_outside_train_bbox": 0.0,
+    "sample_train_image_actual_size": [
+      1320,
+      989
+    ],
+    "cameras_bin_size": [
+      1320,
+      989
+    ]
+  },
+  {
+    "set": "private_set1",
+    "scene": "HCM1439",
+    "n_train_files": 103,
+    "n_registered": 129,
+    "registration_rate": 1.2524,
+    "n_distinct_train_cameras": 1,
+    "train_intrinsics_sample": [
+      {
+        "model": "SIMPLE_RADIAL",
+        "width": 1320,
+        "height": 989,
+        "params": [
+          926.26,
+          660.0,
+          494.5,
+          0.01
+        ]
+      }
+    ],
+    "train_center_bbox_min": [
+      -6.931,
+      -8.951,
+      -7.686
+    ],
+    "train_center_bbox_max": [
+      7.314,
+      3.805,
+      5.655
+    ],
+    "n_points3D": 48347,
+    "points3D_bbox_min": [
+      -60.464,
+      -74.195,
+      -18.439
+    ],
+    "points3D_bbox_max": [
+      65.146,
+      62.546,
+      44.054
+    ],
+    "points3D_centroid": [
+      -1.828,
+      2.746,
+      7.642
+    ],
+    "scene_bbox_diag": 195.912,
+    "n_test_poses": 26,
+    "test_intrinsics_sample": [
+      {
+        "fx": 926.26,
+        "fy": 926.26,
+        "cx": 660.0,
+        "cy": 494.5,
+        "width": 1320,
+        "height": 989
+      }
+    ],
+    "n_distinct_test_intrinsics": 1,
+    "train_dist_to_centroid_median": 2.909,
+    "test_w2c_dist_to_centroid_median": 2.827,
+    "test_asis_dist_to_centroid_median": 2.804,
+    "convention_guess": "w2c (COLMAP standard)",
+    "convention_confidence_ratio": 1.28,
+    "n_test_outside_train_bbox_5pct_margin": 0,
+    "pct_test_outside_train_bbox": 0.0,
+    "sample_train_image_actual_size": [
+      1320,
+      989
+    ],
+    "cameras_bin_size": [
+      1320,
+      989
+    ]
+  },
+  {
+    "set": "private_set1",
+    "scene": "HNI0131",
+    "n_train_files": 240,
+    "n_registered": 466,
+    "registration_rate": 1.9417,
+    "n_distinct_train_cameras": 1,
+    "train_intrinsics_sample": [
+      {
+        "model": "SIMPLE_RADIAL",
+        "width": 1320,
+        "height": 989,
+        "params": [
+          925.48,
+          660.0,
+          494.5,
+          -0.11
+        ]
+      }
+    ],
+    "train_center_bbox_min": [
+      -8.082,
+      -10.557,
+      -9.683
+    ],
+    "train_center_bbox_max": [
+      8.255,
+      7.834,
+      4.821
+    ],
+    "n_points3D": 147464,
+    "points3D_bbox_min": [
+      -135.753,
+      -80.829,
+      -42.884
+    ],
+    "points3D_bbox_max": [
+      109.883,
+      82.236,
+      51.776
+    ],
+    "points3D_centroid": [
+      -0.204,
+      4.055,
+      8.186
+    ],
+    "scene_bbox_diag": 309.657,
+    "n_test_poses": 60,
+    "test_intrinsics_sample": [
+      {
+        "fx": 925.48,
+        "fy": 925.48,
+        "cx": 660.0,
+        "cy": 494.5,
+        "width": 1320,
+        "height": 989
+      }
+    ],
+    "n_distinct_test_intrinsics": 1,
+    "train_dist_to_centroid_median": 3.271,
+    "test_w2c_dist_to_centroid_median": 3.605,
+    "test_asis_dist_to_centroid_median": 3.186,
+    "convention_guess": "as-is (tvec = world pos, unusual)",
+    "convention_confidence_ratio": 3.92,
+    "n_test_outside_train_bbox_5pct_margin": 0,
+    "pct_test_outside_train_bbox": 0.0,
+    "sample_train_image_actual_size": [
+      1320,
+      989
+    ],
+    "cameras_bin_size": [
+      1320,
+      989
+    ]
+  },
+  {
+    "set": "private_set1",
+    "scene": "HNI0265",
+    "n_train_files": 205,
+    "n_registered": 257,
+    "registration_rate": 1.2537,
+    "n_distinct_train_cameras": 1,
+    "train_intrinsics_sample": [
+      {
+        "model": "SIMPLE_RADIAL",
+        "width": 1320,
+        "height": 989,
+        "params": [
+          926.47,
+          660.0,
+          494.5,
+          -0.11
+        ]
+      }
+    ],
+    "train_center_bbox_min": [
+      -6.968,
+      -9.61,
+      -9.11
+    ],
+    "train_center_bbox_max": [
+      7.854,
+      3.719,
+      4.511
+    ],
+    "n_points3D": 83992,
+    "points3D_bbox_min": [
+      -126.867,
+      -81.155,
+      -56.671
+    ],
+    "points3D_bbox_max": [
+      153.408,
+      125.458,
+      56.522
+    ],
+    "points3D_centroid": [
+      -0.315,
+      4.52,
+      8.376
+    ],
+    "scene_bbox_diag": 366.135,
+    "n_test_poses": 52,
+    "test_intrinsics_sample": [
+      {
+        "fx": 926.47,
+        "fy": 926.47,
+        "cx": 660.0,
+        "cy": 494.5,
+        "width": 1320,
+        "height": 989
+      }
+    ],
+    "n_distinct_test_intrinsics": 1,
+    "train_dist_to_centroid_median": 3.26,
+    "test_w2c_dist_to_centroid_median": 3.699,
+    "test_asis_dist_to_centroid_median": 3.26,
+    "convention_guess": "as-is (tvec = world pos, unusual)",
+    "convention_confidence_ratio": 15092.16,
+    "n_test_outside_train_bbox_5pct_margin": 0,
+    "pct_test_outside_train_bbox": 0.0,
+    "sample_train_image_actual_size": [
+      1320,
+      989
+    ],
+    "cameras_bin_size": [
+      1320,
+      989
+    ]
+  },
+  {
+    "set": "private_set1",
+    "scene": "HNI0366",
+    "n_train_files": 240,
+    "n_registered": 357,
+    "registration_rate": 1.4875,
+    "n_distinct_train_cameras": 1,
+    "train_intrinsics_sample": [
+      {
+        "model": "SIMPLE_RADIAL",
+        "width": 1320,
+        "height": 989,
+        "params": [
+          926.49,
+          660.0,
+          494.5,
+          0.01
+        ]
+      }
+    ],
+    "train_center_bbox_min": [
+      -8.541,
+      -8.275,
+      -5.822
+    ],
+    "train_center_bbox_max": [
+      8.59,
+      8.539,
+      2.876
+    ],
+    "n_points3D": 145502,
+    "points3D_bbox_min": [
+      -78.666,
+      -109.125,
+      -1.507
+    ],
+    "points3D_bbox_max": [
+      103.54,
+      93.124,
+      25.388
+    ],
+    "points3D_centroid": [
+      0.303,
+      0.055,
+      7.687
+    ],
+    "scene_bbox_diag": 273.545,
+    "n_test_poses": 60,
+    "test_intrinsics_sample": [
+      {
+        "fx": 926.49,
+        "fy": 926.49,
+        "cx": 660.0,
+        "cy": 494.5,
+        "width": 1320,
+        "height": 989
+      }
+    ],
+    "n_distinct_test_intrinsics": 1,
+    "train_dist_to_centroid_median": 3.279,
+    "test_w2c_dist_to_centroid_median": 3.309,
+    "test_asis_dist_to_centroid_median": 3.366,
+    "convention_guess": "w2c (COLMAP standard)",
+    "convention_confidence_ratio": 2.94,
+    "n_test_outside_train_bbox_5pct_margin": 0,
+    "pct_test_outside_train_bbox": 0.0,
+    "sample_train_image_actual_size": [
+      1320,
+      989
+    ],
+    "cameras_bin_size": [
+      1320,
+      989
+    ]
+  },
+  {
+    "set": "private_set1",
+    "scene": "HNI0437",
+    "n_train_files": 224,
+    "n_registered": 280,
+    "registration_rate": 1.25,
+    "n_distinct_train_cameras": 1,
+    "train_intrinsics_sample": [
+      {
+        "model": "SIMPLE_RADIAL",
+        "width": 1320,
+        "height": 989,
+        "params": [
+          926.75,
+          660.0,
+          494.5,
+          0.01
+        ]
+      }
+    ],
+    "train_center_bbox_min": [
+      -6.748,
+      -8.113,
+      -7.11
+    ],
+    "train_center_bbox_max": [
+      6.698,
+      4.541,
+      3.148
+    ],
+    "n_points3D": 115026,
+    "points3D_bbox_min": [
+      -80.499,
+      -49.124,
+      -26.46
+    ],
+    "points3D_bbox_max": [
+      59.634,
+      83.054,
+      65.435
+    ],
+    "points3D_centroid": [
+      -0.208,
+      3.362,
+      4.294
+    ],
+    "scene_bbox_diag": 213.431,
+    "n_test_poses": 56,
+    "test_intrinsics_sample": [
+      {
+        "fx": 926.75,
+        "fy": 926.75,
+        "cx": 660.0,
+        "cy": 494.5,
+        "width": 1320,
+        "height": 989
+      }
+    ],
+    "n_distinct_test_intrinsics": 1,
+    "train_dist_to_centroid_median": 2.869,
+    "test_w2c_dist_to_centroid_median": 2.851,
+    "test_asis_dist_to_centroid_median": 2.685,
+    "convention_guess": "w2c (COLMAP standard)",
+    "convention_confidence_ratio": 10.2,
+    "n_test_outside_train_bbox_5pct_margin": 0,
+    "pct_test_outside_train_bbox": 0.0,
+    "sample_train_image_actual_size": [
+      1320,
+      989
+    ],
+    "cameras_bin_size": [
+      1320,
+      989
+    ]
+  }
+]
